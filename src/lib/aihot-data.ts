@@ -80,7 +80,7 @@ export function getRecentItems(): AihotItem[] {
 
 export function getAllItems(): AihotItem[] {
   const map = new Map<string, AihotItem>();
-  for (const item of [...getSelectedItems(), ...getRecentItems(), ...getStoryItems()]) {
+  for (const item of [...getSelectedItems(), ...getRecentItems(), ...getStoryItems(), ...getRssItems()]) {
     map.set(item.id, { ...map.get(item.id), ...item });
   }
   return [...map.values()].sort((a, b) =>
@@ -92,6 +92,12 @@ export function getStoryItems(): AihotItem[] {
   const file = path.join(DATA_DIR, "story-items.json");
   if (!fs.existsSync(file)) return [];
   return readJson<AihotItem[]>("story-items.json");
+}
+
+export function getRssItems(): AihotItem[] {
+  const file = path.join(DATA_DIR, "rss-items.json");
+  if (!fs.existsSync(file)) return [];
+  return readJson<AihotItem[]>("rss-items.json");
 }
 
 export function getItem(id: string): AihotItem | undefined {

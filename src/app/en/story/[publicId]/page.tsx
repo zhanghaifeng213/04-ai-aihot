@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/sites/aihot-news/site-chrome";
 import { getStory, getStories } from "@/lib/aihot-data";
+import { MarkdownDoc } from "@/components/sites/aihot-news/markdown-doc";
 import { sitemapExists, sourceUrl } from "@/lib/aihot-sitemap";
 
 export function generateStaticParams() {
@@ -47,9 +48,9 @@ export default async function StoryPage({ params }: { params: Promise<{ publicId
           {story.latestAt ? <span>Latest {story.latestAt}</span> : null}
         </div>
         {story.digest ? (
-          <div className="whitespace-pre-line">{story.digest}</div>
+          <MarkdownDoc content={story.digest} />
         ) : (
-          <p>No digest in the snapshot.</p>
+          <p className="text-ink-3">No digest in the snapshot.</p>
         )}
         <div className="mt-6 flex flex-wrap gap-3 border-t border-line pt-4">
           {Object.entries(story.links || {}).map(([key, href]) => href ? (

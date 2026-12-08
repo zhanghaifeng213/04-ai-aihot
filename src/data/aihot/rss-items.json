@@ -1,0 +1,79 @@
+[
+  {
+    "id": "gg2sz2b9b034enbcgwnhtjry2",
+    "title": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+    "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+    "links": {
+      "aihot": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+    },
+    "source": {
+      "name": "AIHOT RSS"
+    }
+  },
+  {
+    "id": "ykpqhx2alv7ss0vxgwg92i9ez",
+    "title": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+    "summary": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+    "links": {
+      "aihot": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
+    },
+    "source": {
+      "name": "AIHOT RSS"
+    }
+  },
+  {
+    "id": "ylb7j6indgsy8gdhk42eb28qu",
+    "title": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。",
+    "summary": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。",
+    "links": {
+      "aihot": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu"
+    },
+    "source": {
+      "name": "AIHOT RSS"
+    }
+  },
+  {
+    "id": "lthd6hlvvmt4m5lwj248kgdrk",
+    "title": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。",
+    "summary": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。",
+    "links": {
+      "aihot": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk"
+    },
+    "source": {
+      "name": "AIHOT RSS"
+    }
+  },
+  {
+    "id": "o8y09hlmr0s8g7j8bce9lnqhg",
+    "title": "OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。",
+    "summary": "OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。",
+    "links": {
+      "aihot": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg"
+    },
+    "source": {
+      "name": "AIHOT RSS"
+    }
+  },
+  {
+    "id": "ih2qaor2jm39ytx1whcloy0cc",
+    "title": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+    "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+    "links": {
+      "aihot": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc"
+    },
+    "source": {
+      "name": "AIHOT RSS"
+    }
+  },
+  {
+    "id": "g7wvhko57mnad1e9ywaio0he8",
+    "title": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+    "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+    "links": {
+      "aihot": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+    },
+    "source": {
+      "name": "AIHOT RSS"
+    }
+  }
+]

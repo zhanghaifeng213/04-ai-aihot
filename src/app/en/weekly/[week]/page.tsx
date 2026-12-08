@@ -41,12 +41,7 @@ export default async function WeeklyIssuePage({ params }: { params: Promise<{ we
       title={item.headline || `AI Weekly · ${week}`}
       description={`${item.periodStart || ""} — ${item.periodEnd || ""}`}
     >
-      {markdown ? <MarkdownDoc content={markdown} /> : (
-        <div className="rounded-panel border border-line bg-surface p-6 text-ui-body text-ink-2">
-          The markdown for this issue was not included in the snapshot. Original:{" "}
-          <a href={`https://aihot.news/en/weekly/${week}`} className="text-accent underline">aihot.news/en/weekly/{week}</a>
-        </div>
-      )}
+      {markdown ? <MarkdownDoc content={markdown} /> : <PeriodIndexDoc kind="weekly" id={week} item={item} />}
     </PageShell>
   );
 }

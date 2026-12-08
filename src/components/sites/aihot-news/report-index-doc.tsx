@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { ReportIndexItem } from "@/lib/aihot-data";
 
 function sourceHref(item: ReportIndexItem, fallback: string) {
-  return item.links?.aihot?.replace("https://aihot.news", "") || fallback;
+  const href = item.links?.aihot?.replace("https://aihot.news", "");
+  return href?.startsWith("/en/") ? href : fallback;
 }
 
 export function DailyIndexDoc({
