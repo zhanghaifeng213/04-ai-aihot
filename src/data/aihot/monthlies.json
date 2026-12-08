@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "count": 7,
+  "items": [
+    {
+      "month": "2026-11",
+      "periodStart": "2026-11-01",
+      "periodEnd": "2026-11-30",
+      "generatedAt": "2026-12-01T02:30:33.773Z",
+      "headline": "NVIDIA announces CEO change: Jensen Huang steps down, CFO Colette Kress named interim CEO",
+      "links": {
+        "aihot": "https://aihot.news/en/monthly/2026-11"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/monthly/2026-11"
+      }
+    },
+    {
+      "month": "2026-10",
+      "periodStart": "2026-10-01",
+      "periodEnd": "2026-10-31",
+      "generatedAt": "2026-11-01T02:30:18.689Z",
+      "headline": "Anthropic files S-1 with the SEC to launch IPO, plans to list on Nasdaq under the ticker ANT",
+      "links": {
+        "aihot": "https://aihot.news/en/monthly/2026-10"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/monthly/2026-10"
+      }
+    },
+    {
+      "month": "2026-09",
+      "periodStart": "2026-09-01",
+      "periodEnd": "2026-09-30",
+      "generatedAt": "2026-10-01T11:48:32.108Z",
+      "headline": "Anthropic releases Claude Opus 5.5, 40% cheaper than Opus 5",
+      "links": {
+        "aihot": "https://aihot.news/en/monthly/2026-09"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/monthly/2026-09"
+      }
+    },
+    {
+      "month": "2026-08",
+      "periodStart": "2026-08-01",
+      "periodEnd": "2026-08-31",
+      "generatedAt": "2026-09-10T20:56:43.740Z",
+      "headline": "DeepSeek V4 Flash goes open source and tops the rankings",
+      "links": {
+        "aihot": "https://aihot.news/en/monthly/2026-08"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/monthly/2026-08"
+      }
+    },
+    {
+      "month": "2026-07",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-07-31",
+      "generatedAt": "2026-08-01T02:30:22.451Z",
+      "headline": "Agent deployment and the compute race",
+      "links": {
+        "aihot": "https://aihot.news/en/monthly/2026-07"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/monthly/2026-07"
+      }
+    },
+    {
+      "month": "2026-06",
+      "periodStart": "2026-06-01",
+      "periodEnd": "2026-06-30",
+      "generatedAt": "2026-07-02T19:02:01.532Z",
+      "headline": "AI infrastructure and the agent ecosystem accelerate",
+      "links": {
+        "aihot": "https://aihot.news/en/monthly/2026-06"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/monthly/2026-06"
+      }
+    },
+    {
+      "month": "2026-05",
+      "periodStart": "2026-05-01",
+      "periodEnd": "2026-05-31",
+      "generatedAt": "2026-07-02T19:02:18.753Z",
+      "headline": "Open-source models and the agent ecosystem accelerate",
+      "links": {
+        "aihot": "https://aihot.news/en/monthly/2026-05"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/monthly/2026-05"
+      }
+    }
+  ]
+}

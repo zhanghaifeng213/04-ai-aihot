@@ -1,0 +1,112 @@
+[
+  {
+    "source": "/assets/manifest-f5974a13.js",
+    "local": "assets/manifest-f5974a13.js",
+    "bytes": 49630
+  },
+  {
+    "source": "/assets/entry.client-BNCnaCPa.js",
+    "local": "assets/entry.client-BNCnaCPa.js",
+    "bytes": 979
+  },
+  {
+    "source": "/assets/rolldown-runtime-CbXtAM7H.js",
+    "local": "assets/rolldown-runtime-CbXtAM7H.js",
+    "bytes": 589
+  },
+  {
+    "source": "/assets/framework-aI_gqAUj.js",
+    "local": "assets/framework-aI_gqAUj.js",
+    "bytes": 363929
+  },
+  {
+    "source": "/assets/root-Ck5Y5UiB.js",
+    "local": "assets/root-Ck5Y5UiB.js",
+    "bytes": 9312
+  },
+  {
+    "source": "/assets/shared-jbMkI2mn.js",
+    "local": "assets/shared-jbMkI2mn.js",
+    "bytes": 209916
+  },
+  {
+    "source": "/assets/report-latest-BecsvdFZ.js",
+    "local": "assets/report-latest-BecsvdFZ.js",
+    "bytes": 1452
+  },
+  {
+    "source": "/assets/format-CgOcT_Ug.js",
+    "local": "assets/format-CgOcT_Ug.js",
+    "bytes": 5794
+  },
+  {
+    "source": "/assets/ReportPaper-fw1QWJhB.js",
+    "local": "assets/ReportPaper-fw1QWJhB.js",
+    "bytes": 38226
+  },
+  {
+    "source": "/assets/feed-pB6EtuSq.js",
+    "local": "assets/feed-pB6EtuSq.js",
+    "bytes": 40953
+  },
+  {
+    "source": "/assets/root-C0mA2Eed.css",
+    "local": "assets/root-C0mA2Eed.css",
+    "bytes": 139444
+  },
+  {
+    "source": "/api/img-proxy?u=https%3A%2F%2Fimg.ithome.com%2Fnewsuploadfiles%2F2026%2F11%2F04897187-2e54-4750-9328-9eecc24cce8e.jpg%3Fx-bce-process%3Dimage%2Fformat%2Cf_auto&mode=full&exp=1796860800&sig=ec6db1664dfdac63",
+    "local": "assets/img-00.bin",
+    "bytes": 29516
+  },
+  {
+    "source": "/api/img-proxy?u=https%3A%2F%2Fthe-decoder.com%2Fresources%2Ffavicons%2Fapple-touch-icon-60x60.png%3Fv%3D3&mode=avatar&exp=1798848000&sig=305ea1db0329c341",
+    "local": "assets/img-01.bin",
+    "bytes": 1030
+  },
+  {
+    "source": "/api/img-proxy?u=https%3A%2F%2Fwww.ithome.com%2Fimg%2Ft.png&mode=avatar&exp=1798848000&sig=288ebc3ee93713be",
+    "local": "assets/img-02.bin",
+    "bytes": 974
+  },
+  {
+    "source": "/api/img-proxy?u=https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1100512198139498497%2FutHSJ4st_bigger.png&mode=avatar&exp=1798848000&sig=da1f2973c75c9af2",
+    "local": "assets/img-03.bin",
+    "bytes": 1568
+  },
+  {
+    "source": "/api/img-proxy?u=https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2006806326140350470%2FKd5oZv-f_bigger.jpg&mode=avatar&exp=1798848000&sig=fc8c3d0ec1cf8302",
+    "local": "assets/img-04.bin",
+    "bytes": 2275
+  },
+  {
+    "source": "/api/img-proxy?u=https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1927407622602276864%2Fc_5uOZij_bigger.jpg&mode=avatar&exp=1798848000&sig=4f251bdc8c71b8af",
+    "local": "assets/img-05.bin",
+    "bytes": 2409
+  },
+  {
+    "source": "/api/img-proxy?u=https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2006485392326004737%2FEMUfrfo8_bigger.jpg&mode=avatar&exp=1798848000&sig=8a3925a52da6ce96",
+    "local": "assets/img-06.bin",
+    "bytes": 1556
+  },
+  {
+    "source": "/icon.png",
+    "local": "assets/icon.png",
+    "bytes": 11290
+  },
+  {
+    "source": "/apple-icon.png",
+    "local": "assets/apple-icon.png",
+    "bytes": 16385
+  },
+  {
+    "source": "/favicon.ico",
+    "local": "assets/favicon.ico",
+    "bytes": 6738
+  },
+  {
+    "source": "/manifest.webmanifest",
+    "local": "assets/manifest.webmanifest",
+    "bytes": 804
+  }
+]

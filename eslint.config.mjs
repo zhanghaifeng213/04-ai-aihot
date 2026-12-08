@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Source-page research artifacts are evidence, not application code.
+    "docs/research/**/mirror/assets/**",
   ]),
 ]);
 

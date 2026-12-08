@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AIHOT — 精选全文</title>
+    <link>https://aihot.news/</link>
+    <description>最新 50 条 AIHOT 精选；允许转载的来源会直接附上全文，其余提供摘要与阅读链接。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://aihot.news/feed/full.xml" rel="self" type="application/rss+xml" />
+    <ttl>30</ttl>
+    <generator>AIHOT (https://aihot.news/agent)</generator>
+    <item>
+      <title><![CDATA[Addy Osmani 谈有或没有智能体的好写作]]></title>
+      <link>https://aihot.news/items/o47fy1f979e5r1er7htud17m1</link>
+      <description><![CDATA[<p>Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。</p>
+<p>🔗 <a href="https://x.com/addyosmani/status/2130198795678015606">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/o47fy1f979e5r1er7htud17m1">https://aihot.news/items/o47fy1f979e5r1er7htud17m1</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Tue, 08 Dec 2026 07:12:24 GMT</pubDate>
+      <guid isPermaLink="false">o47fy1f979e5r1er7htud17m1</guid>
+      <author>noreply@aihot.news (Addy Osmani)</author>
+    </item>
+    <item>
+      <title><![CDATA[卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流]]></title>
+      <link>https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618</link>
+      <description><![CDATA[<p>作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。</p>
+<p>🔗 <a href="https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618">https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Mon, 07 Dec 2026 23:56:00 GMT</pubDate>
+      <guid isPermaLink="false">dmhlwljx5oikwp2p46y9l0618</guid>
+      <author>noreply@aihot.news (公众号：数字生命卡兹克)</author>
+    </item>
+    <item>
+      <title><![CDATA[Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶]]></title>
+      <link>https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs</link>
+      <description><![CDATA[<p>TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs">https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Mon, 07 Dec 2026 21:23:35 GMT</pubDate>
+      <guid isPermaLink="false">t5l043l0vfow119a7gmgd4dcs</guid>
+      <author>noreply@aihot.news (TechCrunch：AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单]]></title>
+      <link>https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl</link>
+      <description><![CDATA[<p>Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。</p>
+<p>🔗 <a href="https://x.com/poteto/status/2130046873268334977">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl">https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl</a></p>]]></description>
+      <content:encoded><![CDATA[<p>关于“软件工厂”我要说的最后一点——这个词在语义上已经被稀释得如此严重，变成了一个毫无意义的含糊其辞。我真的希望这个词能尽快消失。几个月前它或许还有用，但如今我认为更值得做的是具体化，去谈论你可以用来真正提升智能体产出效果的具体技术。</p><p>以下是我从我的 AIE 演讲中提取的一大份（并非详尽无遗的）清单，你可以让你的智能体去为你研究并解释。最棒的是，作为软件工程师，你可以提升自己的技艺，学习这些东西，并在自己的代码库中亲自实现它们。</p><p>这些技术大多把智能体的判断推向确定性，从而带来更可预测的结果，以及高得多的 token 效率，因为你的代码库能够自我治理。而且它不会把你锁定在任何厂商的专有产品上，因为这是你自己拥有的代码。</p><p>只有极小一部分东西需要以规则或技能的形式依赖智能体判断。这些需要经过评估，这样你才能严格确认它们是否真的改善了结果。但你可以用任何 harness 轻松地自己搭建一套评估套件，只要让你的智能体去做就行。</p><p>最好的“工厂”是你用自己代码亲手构建和设计的那些！</p><p>---</p><p>1. 代码库形态（让正确的事成为容易的事）</p><ul><li>类型系统、让非法状态无法表示、细化类型</li><li>重构、深模块、清晰的模块边界</li><li>用于全仓库改动的 codemod，用编辑语法树的工具而非查找替换来完成</li><li>删除死代码和遗留 API，这样智能体就不会复制错误的模式</li></ul><p>2. 静态分析（在任何东西运行之前就发现问题）</p><ul><li>类型检查、自定义 lint 规则、格式化工具</li><li>架构与导入边界检查、依赖规则</li><li>死代码与未使用导出检测</li></ul><p>3. 测试（在示例上检查行为）</p><ul><li>集成测试和端到端测试（少写单元测试）</li><li>快照/期望测试与黄金测试</li><li>基于属性的测试、模糊测试</li><li>基于模型的测试、差分测试（比较两种实现）、契约测试</li><li>变异测试，用于检查你的测试是否真的能捕获 bug</li></ul><p>4. 形式化方法（证明在所有输入上的行为）</p><ul><li>用 TLA+ 进行模型检查</li><li>Lean 或 Coq 之类的证明助手</li><li>Z3 之类的 SMT 求解器、契约式设计</li></ul><p>5. 运行时（检查生产环境中实际发生的情况）</p><ul><li>运行时验证、断言、不变量</li><li>确定性模拟测试（FoundationDB 和 Antithesis 就这么做）、记录与回放</li><li>可观测性与追踪、功能开关、金丝雀发布</li></ul><p>6. 反馈回路（让上述一切能被智能体使用的关键）</p><ul><li>CI 门禁、封闭且可复现的构建、沙箱环境</li><li>快速测试回路、评估</li></ul><p>7. 智能体判断</p><p>• 规则、技能、提示词和代码审查，仅用于上述任何工具都无法决定的事情</p><p><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g" target="_blank" rel="noopener noreferrer nofollow">youtube.com/watch?v=O_zcc6Xl1…</a></p><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl">https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl</a></p>]]></content:encoded>
+      <category>教程</category>
+      <pubDate>Mon, 07 Dec 2026 21:08:43 GMT</pubDate>
+      <guid isPermaLink="false">vvv37dul17gqokz1zmxrrymkl</guid>
+      <author>noreply@aihot.news (Lauren Tan)</author>
+    </item>
+    <item>
+      <title><![CDATA[Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议]]></title>
+      <link>https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh</link>
+      <description><![CDATA[<p>Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。</p>
+<p>🔗 <a href="https://x.com/adocomplete/status/2129993310014222790">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh">https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Mon, 07 Dec 2026 17:35:53 GMT</pubDate>
+      <guid isPermaLink="false">kxef0jx6pfcpc567rswg6ftfh</guid>
+      <author>noreply@aihot.news (Ado Kukic)</author>
+    </item>
+    <item>
+      <title><![CDATA[蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型]]></title>
+      <link>https://aihot.news/items/z2t73byvtylpl830uom6uk14p</link>
+      <description><![CDATA[<p>蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。</p>
+<p>🔗 <a href="https://x.com/AntLingAGI/status/2129983905034100982">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/z2t73byvtylpl830uom6uk14p">https://aihot.news/items/z2t73byvtylpl830uom6uk14p</a></p>]]></description>
+      <content:encoded><![CDATA[<p>我们开源了 Ling-3.2-flash，这是一个原生多模态 MoE，总参数 560B，每 token 激活 25B，上下文窗口为 1M token。<br>它在 Artificial Analysis Intelligence Index v5.0.2 上得分为 33，比 Ling-3.1-flash-1019（30）提高了 3 分。</p><p><img src="https://aihot.news/api/img-proxy?u=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHY8lZwDagAA01yK.jpg&amp;mode=full&amp;exp=1797379200&amp;sig=599b832646afaed6" alt="" loading="lazy" decoding="async"></p><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/z2t73byvtylpl830uom6uk14p">https://aihot.news/items/z2t73byvtylpl830uom6uk14p</a></p>]]></content:encoded>
+      <category>AI 模型</category>
+      <pubDate>Mon, 07 Dec 2026 16:58:30 GMT</pubDate>
+      <guid isPermaLink="false">z2t73byvtylpl830uom6uk14p</guid>
+      <author>noreply@aihot.news (蚂蚁百灵)</author>
+    </item>
+    <item>
+      <title><![CDATA[GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一]]></title>
+      <link>https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh</link>
+      <description><![CDATA[<p>GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。</p>
+<p>🔗 <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh">https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
+      <guid isPermaLink="false">hn1zhutmbcpt8d4me3s1155nh</guid>
+      <author>noreply@aihot.news (GitHub Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下]]></title>
+      <link>https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf</link>
+      <description><![CDATA[<p>Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。</p>
+<p>🔗 <a href="https://www.preferred.jp/ja/news/pr2026208">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf">https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">hknqa4a6he7eogo0c6113vbmf</guid>
+      <author>noreply@aihot.news (Preferred Networks：AI 研究与产品)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录]]></title>
+      <link>https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13</link>
+      <description><![CDATA[<p>OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13">https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Mon, 07 Dec 2026 15:47:33 GMT</pubDate>
+      <guid isPermaLink="false">q9azxqxg4bpkm5w589ez7ow13</guid>
+      <author>noreply@aihot.news (TechCrunch：AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率]]></title>
+      <link>https://aihot.news/items/eekcf18ngib653b02wbk1r3me</link>
+      <description><![CDATA[<p>Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。</p>
+<p>🔗 <a href="https://allenai.org/blog/weather-downscaling">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/eekcf18ngib653b02wbk1r3me">https://aihot.news/items/eekcf18ngib653b02wbk1r3me</a></p>]]></description>
+      <category>AI 模型</category>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">eekcf18ngib653b02wbk1r3me</guid>
+      <author>noreply@aihot.news (Ai2 / Allen Institute for AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量]]></title>
+      <link>https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp</link>
+      <description><![CDATA[<p>OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。</p>
+<p>🔗 <a href="https://openrouter.ai/blog/insights/deepseek-vs-claude/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp">https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">xia13y0ms9jadbm3mq2zyy0rp</guid>
+      <author>noreply@aihot.news (OpenRouter：Announcements)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法]]></title>
+      <link>https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t</link>
+      <description><![CDATA[<p>Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。</p>
+<p>🔗 <a href="https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t">https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">txllhzwnsay4lsbmta5mk1f3t</guid>
+      <author>noreply@aihot.news (Claude：Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点]]></title>
+      <link>https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5</link>
+      <description><![CDATA[<p>卡兹克用近万字梳理近期AI与密码学危机时间线。</p>
+<p>🔗 <a href="https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5">https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 23:56:00 GMT</pubDate>
+      <guid isPermaLink="false">wovuxsvxusao5jzlb1zsfb4r5</guid>
+      <author>noreply@aihot.news (公众号：数字生命卡兹克)</author>
+    </item>
+    <item>
+      <title><![CDATA[英国 AISI 总结 AI 系统影响人类能力的研究发现]]></title>
+      <link>https://aihot.news/items/f24tjrazygquprqcrny55k7ih</link>
+      <description><![CDATA[<p>英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。</p>
+<p>🔗 <a href="https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/f24tjrazygquprqcrny55k7ih">https://aihot.news/items/f24tjrazygquprqcrny55k7ih</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sun, 06 Dec 2026 23:00:00 GMT</pubDate>
+      <guid isPermaLink="false">f24tjrazygquprqcrny55k7ih</guid>
+      <author>noreply@aihot.news (英国 AI Security Institute：Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究]]></title>
+      <link>https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9</link>
+      <description><![CDATA[<p>据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。</p>
+<p>🔗 <a href="https://www.ithome.com/1/037/798.htm">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9">https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 22:56:58 GMT</pubDate>
+      <guid isPermaLink="false">grgwbls2gm409v4vnzh5el8g9</guid>
+      <author>noreply@aihot.news (IT之家·人工智能)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 员工讲解 Claude 聊天内交互式可视化的用法]]></title>
+      <link>https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx</link>
+      <description><![CDATA[<p>Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。</p>
+<p>🔗 <a href="https://x.com/adocomplete/status/2129687810810724826">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx">https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Sun, 06 Dec 2026 21:21:56 GMT</pubDate>
+      <guid isPermaLink="false">meyifrvongrxyvq6jmpjyxhtx</guid>
+      <author>noreply@aihot.news (Ado Kukic)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成]]></title>
+      <link>https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp</link>
+      <description><![CDATA[<p>Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。</p>
+<p>🔗 <a href="https://x.com/adocomplete/status/2129653467438624817">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp">https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Sun, 06 Dec 2026 19:05:28 GMT</pubDate>
+      <guid isPermaLink="false">esdmdcb323qh4itvayb0zzlpp</guid>
+      <author>noreply@aihot.news (Ado Kukic)</author>
+    </item>
+    <item>
+      <title><![CDATA[YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成]]></title>
+      <link>https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6</link>
+      <description><![CDATA[<p>Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。</p>
+<p>🔗 <a href="https://x.com/mustafasuleyman/status/2129628585657094295">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6">https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6</a></p>]]></description>
+      <content:encoded><![CDATA[<p>YouTube 将停止为 100% AI 生成的作品支付版税。这是保护人类收入的有趣进展。我想知道这还应该应用到哪些地方？</p><blockquote><p>引用 @nealmohan：</p><p>艺术家们就 AI 向我们表达了两点诉求：保护他们的声音，并确保他们获得公平报酬。今天，@YouTube 正在同时采取行动。以下是我们正在做的事情：</p><p>🎤 开始推出一项技术，帮助参与的艺术家及其代表发现复制其演唱声音的 AI 生成歌曲，并请求移除。</p><p>💸 目前正在推出变更，将完全由 AI 生成的曲目排除在音乐订阅分成之外，以便资金惠及创作音乐的人。</p><p>🎧 在推荐中将人类艺术家放在首位。我们正在继续努力，将粉丝与由人创作的音乐连接起来，并减少低质量 AI 曲目的推荐。</p><p>感谢音乐行业各合作伙伴与我们合作。更多信息：<a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/" target="_blank" rel="noopener noreferrer nofollow">blog.youtube/news-and-events/…</a></p><p><a href="https://x.com/nealmohan/status/2128981211897110705">https://x.com/nealmohan/status/2128981211897110705</a></p></blockquote><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6">https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6</a></p>]]></content:encoded>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 17:26:36 GMT</pubDate>
+      <guid isPermaLink="false">t8i5y93eswhnsvizx4fpohrm6</guid>
+      <author>noreply@aihot.news (Mustafa Suleyman)</author>
+    </item>
+    <item>
+      <title><![CDATA[Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频]]></title>
+      <link>https://aihot.news/items/xxoh229389ls5p4v77o8sx32a</link>
+      <description><![CDATA[<p>Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。</p>
+<p>🔗 <a href="https://x.com/ClementDelangue/status/2129624519023469036">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/xxoh229389ls5p4v77o8sx32a">https://aihot.news/items/xxoh229389ls5p4v77o8sx32a</a></p>]]></description>
+      <content:encoded><![CDATA[<p>就是这个。时间太短了，所以没能聊到开源 AI 和其他重要话题，但挺有意思的</p><blockquote><p>引用 @FaceTheNation：</p><p>观看：@margbrennan 与 Hugging Face 首席执行官 Clem Delangue 交谈，这家公司是一家人工智能公司，目前正被 Nvidia 收购。</p><p><a href="https://x.com/FaceTheNation/status/2129612668415701311">https://x.com/FaceTheNation/status/2129612668415701311</a></p></blockquote><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/xxoh229389ls5p4v77o8sx32a">https://aihot.news/items/xxoh229389ls5p4v77o8sx32a</a></p>]]></content:encoded>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 17:10:26 GMT</pubDate>
+      <guid isPermaLink="false">xxoh229389ls5p4v77o8sx32a</guid>
+      <author>noreply@aihot.news (Clément Delangue)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 随机对照试验：Claude Code 能否加速社会科学研究]]></title>
+      <link>https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi</link>
+      <description><![CDATA[<p>Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。</p>
+<p>🔗 <a href="https://www.anthropic.com/research/social-science-rct">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi">https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">n9ivcfclfbz7ucgt379yy4qzi</guid>
+      <author>noreply@aihot.news (Anthropic：Research)</author>
+    </item>
+    <item>
+      <title><![CDATA[MiniMax 开源 MFlashKV：SSD 承载 KV cache，每 GB 成本较 HBM 降低约 99.4%]]></title>
+      <link>https://aihot.news/items/mrvwt8ycoc0wxatbxq7uzmq1u</link>
+      <description><![CDATA[<p>MiniMax 开源 MFlashKV，这是一个支撑 MiniMax M4 的高性能基础设施模块，让加速器直接对远程 NVMe SSD 上的 KV cache 块发起异步读写，在 decode 侧动态加载 KV 块以扩大缓存容量并降低 HBM 占用。</p>
+<p>🔗 <a href="https://www.minimax.io/blog/mflashkv-open">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/mrvwt8ycoc0wxatbxq7uzmq1u">https://aihot.news/items/mrvwt8ycoc0wxatbxq7uzmq1u</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">mrvwt8ycoc0wxatbxq7uzmq1u</guid>
+      <author>noreply@aihot.news (MiniMax：Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统]]></title>
+      <link>https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w</link>
+      <description><![CDATA[<p>Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。</p>
+<p>🔗 <a href="https://www.goodfire.com/research/kimi-k3-1-monitors">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w">https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">akb92r29d71pr0h6pi4b90j6w</guid>
+      <author>noreply@aihot.news (Goodfire Research)</author>
+    </item>
+    <item>
+      <title><![CDATA[Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金]]></title>
+      <link>https://aihot.news/items/is5kvohl0trevkcn7y0exjn48</link>
+      <description><![CDATA[<p>Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。</p>
+<p>🔗 <a href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/is5kvohl0trevkcn7y0exjn48">https://aihot.news/items/is5kvohl0trevkcn7y0exjn48</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 13:00:23 GMT</pubDate>
+      <guid isPermaLink="false">is5kvohl0trevkcn7y0exjn48</guid>
+      <author>noreply@aihot.news (The Decoder：AI News)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude]]></title>
+      <link>https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi</link>
+      <description><![CDATA[<p>Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。</p>
+<p>🔗 <a href="https://x.com/adocomplete/status/2129365260142551501">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi">https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Sun, 06 Dec 2026 00:00:14 GMT</pubDate>
+      <guid isPermaLink="false">ld81vvm5nmclj5b1cr9tebahi</guid>
+      <author>noreply@aihot.news (Ado Kukic)</author>
+    </item>
+    <item>
+      <title><![CDATA[François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全]]></title>
+      <link>https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0</link>
+      <description><![CDATA[<p>François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。</p>
+<p>🔗 <a href="https://x.com/fchollet/status/2129285542634570186">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0">https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0</a></p>]]></description>
+      <content:encoded><![CDATA[<p>ECC 已被攻破/削弱。任何等于或低于 256 位的都应被视为不安全，并且可以用非常合理的算力破解，这使得攻击不仅在理论上可行，而且在实践中也可行。</p><blockquote><p>引用 @AnthropicAI：</p><p>Anthropic 与 OpenAI 关于近期密码学进展的联合声明 <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer nofollow">anthropic.com/news/joint-stat…</a></p><p><a href="https://x.com/AnthropicAI/status/2129264898932899987">https://x.com/AnthropicAI/status/2129264898932899987</a></p></blockquote><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0">https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0</a></p>]]></content:encoded>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 18:43:28 GMT</pubDate>
+      <guid isPermaLink="false">ky4elc2n99ufxed6nny04x6q0</guid>
+      <author>noreply@aihot.news (Francois Chollet)</author>
+    </item>
+    <item>
+      <title><![CDATA[英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查]]></title>
+      <link>https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej</link>
+      <description><![CDATA[<p>英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在&apos;重大缺陷&apos;，原因是高管未能营造适当的&apos;高层基调&apos;。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej">https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 01:29:08 GMT</pubDate>
+      <guid isPermaLink="false">sqbb92hcs1b2frvp8i677ffej</guid>
+      <author>noreply@aihot.news (TechCrunch：AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密]]></title>
+      <link>https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2</link>
+      <description><![CDATA[<p>Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。</p>
+<p>🔗 <a href="https://replit.com/blog/encryption-y2k-moment">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2">https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">gg2sz2b9b034enbcgwnhtjry2</guid>
+      <author>noreply@aihot.news (Replit：Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标]]></title>
+      <link>https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez</link>
+      <description><![CDATA[<p>彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。</p>
+<p>🔗 <a href="https://www.ithome.com/1/037/328.htm">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez">https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 23:11:04 GMT</pubDate>
+      <guid isPermaLink="false">ykpqhx2alv7ss0vxgwg92i9ez</guid>
+      <author>noreply@aihot.news (IT之家·人工智能)</author>
+    </item>
+    <item>
+      <title><![CDATA[Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上]]></title>
+      <link>https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu</link>
+      <description><![CDATA[<p>Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。</p>
+<p>🔗 <a href="https://x.com/adocomplete/status/2128985231051120656">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu">https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Fri, 04 Dec 2026 22:50:08 GMT</pubDate>
+      <guid isPermaLink="false">ylb7j6indgsy8gdhk42eb28qu</guid>
+      <author>noreply@aihot.news (Ado Kukic)</author>
+    </item>
+    <item>
+      <title><![CDATA[SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据]]></title>
+      <link>https://aihot.news/items/rdickp8zooc1r408faowh23p6</link>
+      <description><![CDATA[<p>SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。</p>
+<p>🔗 <a href="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/rdickp8zooc1r408faowh23p6">https://aihot.news/items/rdickp8zooc1r408faowh23p6</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 22:19:30 GMT</pubDate>
+      <guid isPermaLink="false">rdickp8zooc1r408faowh23p6</guid>
+      <author>noreply@aihot.news (SemiAnalysis)</author>
+    </item>
+    <item>
+      <title><![CDATA[Amazon 发布 Chronos-3：用自然语言引导时间序列预测]]></title>
+      <link>https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp</link>
+      <description><![CDATA[<p>Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。</p>
+<p>🔗 <a href="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp">https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp</a></p>]]></description>
+      <category>AI 模型</category>
+      <pubDate>Fri, 04 Dec 2026 21:43:06 GMT</pubDate>
+      <guid isPermaLink="false">arkg6payphdrjnlot6nq4h5bp</guid>
+      <author>noreply@aihot.news (Amazon Science)</author>
+    </item>
+    <item>
+      <title><![CDATA[Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半]]></title>
+      <link>https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78</link>
+      <description><![CDATA[<p>Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。</p>
+<p>🔗 <a href="https://x.com/ArtificialAnlys/status/2128949346867843393">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78">https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78</a></p>]]></description>
+      <content:encoded><![CDATA[<p>MiniMax M4 在 Artificial Analysis Intelligence Index 上得分 47，智能水平与 Kimi K3.1 Pro 相当，而每任务成本不到后者的一半</p><p>@MiniMax_AI 的最新旗舰是一款混合专家模型，总参数 2.74T，每 token 激活 66B，相比 M3 的 428B 总参数和 23B 激活大幅提升。MiniMax M4 在全部 68 个注意力层中采用了 MiniMax 新的稀疏注意力机制。MiniMax M4 发布时为闭源权重。MiniMax 计划在完成内部和第三方安全评估后发布权重。</p><ul><li>相比 MiniMax M3 提升 28 分：在最高推理强度下，MiniMax M4 得分 47，而 M3 为 19。在我们评估过的中国实验室模型中，MiniMax M4 和 Kimi K3.1 Pro（max）并列 Intelligence Index 最高分。MiniMax M4 的部分最大提升来自终端任务：Terminal-Bench 4.1 从 2% 提升至 56%，Terminal-Bench-Science 从不到 1% 提升至 43%。</li><li>仓库级编码能力强：MiniMax M4 在 FrontierCode-AA 2.0 上得分 33%，领先 GLM-5.4（max，28%）、Qwen4 Max（xhigh，26%）和 Kimi K3.1 Pro（max，25%）。Kimi 在 Terminal-Bench 4.1 上领先，为 68%，而 MiniMax M4 为 56%。</li><li>相同 Index 得分下每任务成本更低：MiniMax M4 每 Index 任务成本为 $1.74，而 Kimi K3.1 Pro 为 $3.68，尽管它生成的输出 token 数约为后者的两倍（149k 对 72k）。MiniMax M4 每百万输出 token 收费 $3.10，每百万缓存输入 token 收费 $0.05，而 Kimi 分别为 $10 和 $0.20。MiniMax M3 每任务成本为 $1.29。</li><li>幻觉更少但跳过的问题更多：MiniMax M4 的 AA-Omniscience 得分从 −6 升至 16。它回答了 67% 的问题，低于 M3 的 98%。其幻觉率从 91% 降至 42%，而准确率从 45% 降至 41%。</li></ul><p>其他模型细节：</p><ul><li>规模：总参数 2.74T，每 token 激活 66B</li><li>上下文窗口：1M tokens</li><li>多模态：文本和图像输入，文本输出</li><li>定价：每百万输入 token $0.80，每百万缓存输入 token $0.05，每百万输出 token $3.10（USD）</li><li>权重与许可证：计划在完成内部和第三方安全评估后发布权重。MiniMax 尚未公布许可证。</li><li>可用性：MiniMax API、M Plan 和 MiniMax Code</li></ul><p><img src="https://aihot.news/api/img-proxy?u=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHYuL5_3a4AAczyj.jpg&amp;mode=full&amp;exp=1797379200&amp;sig=98993297829487d3" alt="" loading="lazy" decoding="async"></p><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78">https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78</a></p>]]></content:encoded>
+      <category>AI 模型</category>
+      <pubDate>Fri, 04 Dec 2026 20:27:32 GMT</pubDate>
+      <guid isPermaLink="false">l4dyurt3s2ni3h3vszs01mw78</guid>
+      <author>noreply@aihot.news (Artificial Analysis)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 员工讲解 Claude Code prompt hook 的配置与用法]]></title>
+      <link>https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk</link>
+      <description><![CDATA[<p>Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。</p>
+<p>🔗 <a href="https://x.com/adocomplete/status/2128928384361394413">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk">https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Fri, 04 Dec 2026 19:04:15 GMT</pubDate>
+      <guid isPermaLink="false">lthd6hlvvmt4m5lwj248kgdrk</guid>
+      <author>noreply@aihot.news (Ado Kukic)</author>
+    </item>
+    <item>
+      <title><![CDATA[纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数]]></title>
+      <link>https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c</link>
+      <description><![CDATA[<p>Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。</p>
+<p>🔗 <a href="https://x.com/satyanadella/status/2128913324612219128">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c">https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Copilot Fusion 现已在 @ArtificialAnlys Agent Index 上排名第一，在测试过的所有编码代理中质量最高，且每项任务成本最多降低 67%。</p><blockquote><p>引用 @ArtificialAnlys：</p><p>GitHub Copilot 中的 Copilot Fusion 以 60 分领跑 Artificial Analysis Coding Agent Index，其每任务成本仅为 Claude Code 中 Claude Opus 5.5 的三分之一</p><p>Copilot Fusion 通过调用来自 Anthropic 和 OpenAI 等多个模型家族的模型来编排请求。在 GitHub Copilot CLI 中，Copilot Fusion（max）在 Coding Agent Index v2.1 上得分 60，比 Antigravity CLI 中的 Gemini 4 Neon（xhigh，59）高 1 分，比 Claude Code 中的 Claude Fable 5.2（xhigh，58）以及采用 Claude Opus 5.5（max）+ GPT-6 Luna（high）的 Devin Fusion（58）高 2 分。</p><p>关键要点：</p><ul><li>每任务成本低于其他领先智能体：Copilot Fusion 位于 Coding Agent Index 与每任务成本的帕累托前沿上，每任务成本为 $4.13。相比之下，Gemini 4 Neon（xhigh）为 $6.86，Devin Fusion 为 $8.75，Claude Code 中的 Claude Opus 5.5（max）为 $12.61。</li><li>领跑 Terminal-Bench 4.1：Copilot Fusion 在 Terminal-Bench 4.1 上得分 71%，领先于 Claude Code 中的 Claude Opus 5.5（max，65%）和 Gemini 4 Neon（65%）。它在 SWE-Atlas-QnA-AA 上得分 63%，落后于 Devin Fusion（68%）和 Claude Code 中的 Claude Opus 5.5（max，66%）。在 FrontierCode 2.0 上它得分 46%，落后于 Claude Fable 5.2（xhigh，49%）。</li><li>token 用量为 Claude Code 中 Opus 5.5 的一半：Copilot Fusion 每任务使用 7.7M tokens，而 Claude Code 中的 Claude Opus 5.5（max）为 15.9M，Gemini 4 Neon（xhigh）为 13.8M，Devin Fusion 为 12.4M。</li></ul><p><a href="https://x.com/ArtificialAnlys/status/2128897423720202341">https://x.com/ArtificialAnlys/status/2128897423720202341</a></p></blockquote><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c">https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c</a></p>]]></content:encoded>
+      <category>AI 模型</category>
+      <pubDate>Fri, 04 Dec 2026 18:04:24 GMT</pubDate>
+      <guid isPermaLink="false">irucqeu1dgjaxbuaz8s7hfq9c</guid>
+      <author>noreply@aihot.news (Satya Nadella)</author>
+    </item>
+    <item>
+      <title><![CDATA[Comfy Agent 现已在本地 ComfyUI Desktop 可用]]></title>
+      <link>https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah</link>
+      <description><![CDATA[<p>Comfy 官方宣布 Comfy Agent 正式登陆本地 ComfyUI Desktop，与 Comfy Cloud 版一致，可用自己的 GPU、模型和自定义节点，本地运行工作流免费，聊天经 Comfy 在线模型计积分。</p>
+<p>🔗 <a href="https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah">https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Fri, 04 Dec 2026 16:35:14 GMT</pubDate>
+      <guid isPermaLink="false">xt73x4j0koi73h7h0za1i4rah</guid>
+      <author>noreply@aihot.news (Comfy Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点]]></title>
+      <link>https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb</link>
+      <description><![CDATA[<p>Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。</p>
+<p>🔗 <a href="https://www.anthropic.com/news/joint-statement-cryptography">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb">https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">ujdegcwcs84zpwby1npilkvrb</guid>
+      <author>noreply@aihot.news (Anthropic：Newsroom)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise]]></title>
+      <link>https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg</link>
+      <description><![CDATA[<p>OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。</p>
+<p>🔗 <a href="https://openai.com/index/expanding-ai-access-california-government">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg">https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">o8y09hlmr0s8g7j8bce9lnqhg</guid>
+      <author>noreply@aihot.news (OpenAI 官网动态)</author>
+    </item>
+    <item>
+      <title><![CDATA[MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文]]></title>
+      <link>https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i</link>
+      <description><![CDATA[<p>MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。</p>
+<p>🔗 <a href="https://www.minimax.io/blog/m4">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i">https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i</a></p>]]></description>
+      <category>AI 模型</category>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">ggjutsnq1o0mtfu2i441hgt6i</guid>
+      <author>noreply@aihot.news (MiniMax：Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%]]></title>
+      <link>https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm</link>
+      <description><![CDATA[<p>据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。</p>
+<p>🔗 <a href="https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm">https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 11:23:35 GMT</pubDate>
+      <guid isPermaLink="false">ba11d27bcgmgsm9xksm1x4zhm</guid>
+      <author>noreply@aihot.news (The Decoder：AI News)</author>
+    </item>
+    <item>
+      <title><![CDATA[腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver]]></title>
+      <link>https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12</link>
+      <description><![CDATA[<p>腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。</p>
+<p>🔗 <a href="https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12">https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Fri, 04 Dec 2026 03:37:40 GMT</pubDate>
+      <guid isPermaLink="false">m9d6jt4ft6bvmh6x21eopef12</guid>
+      <author>noreply@aihot.news (公众号：腾讯混元)</author>
+    </item>
+    <item>
+      <title><![CDATA[Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型]]></title>
+      <link>https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz</link>
+      <description><![CDATA[<p>Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 150B 参数以下最智能的模型。该模型是 Qwen4 家族首个小尺寸开放权重 MoE 模型，Apache 2.0 协议，35B 总参数、3B 激活，含 20B n-gram embedding 和 2B MTP，总计 57B。Intelligence Index 得分 25，领先同尺寸的 Inkling 2 Mini（20）5 分；每任务成本 $0.55，约为 Qwen3.8 27B（$3.53）的 1/6；上下文窗口 1M tokens，定价 $0.06/$0.36 per 1M input/output tokens，缓存命中 $0.003。</p>
+<p>🔗 <a href="https://x.com/Alibaba_Qwen/status/2128689014370918506">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz">https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz</a></p>]]></description>
+      <content:encoded><![CDATA[<p>感谢 @ArtificialAnlys 的详细分析！🫶 很高兴看到 Qwen4-35B-A3B 是 150B 以下最智能的。</p><blockquote><p>引用 @ArtificialAnlys：</p><p>Qwen4 35B A3B 是 150B 参数以下最智能的模型，在 Intelligence Index 上比 Inkling 2 Mini 领先 5 分，且每任务成本相近</p><p>@Alibaba_Qwen 发布了 Qwen4 35B A3B，这是 Qwen4 系列中首个小型开放权重模型，采用 Apache 2.0 许可证。它是一个混合专家（MoE）模型，总参数 35B、激活参数 3B，外加 20B n-gram 嵌入和 2B 多令牌预测（MTP）模块，总参数达 57B。</p><p>xhigh 推理强度下的关键要点：<br>➤ Qwen4 35B A3B 在 Intelligence Index 上得分 25，比同尺寸模型领先 5 分：Inkling 2 Mini（26B A5.4B）、Nanbeige4.3-33B 和 Qwen3.8 27B（xhigh）均为 20 分。在其尺寸之上，Ling-3.2-air（124B A5.5B）得 23 分，首个得分更高的模型是 Qwen3.8-Flash-Next（176B A6B，28 分）。</p><ul><li>Qwen4 35B A3B 是激活参数低于 5B 的最智能模型：其激活参数为 3B，领先于 Inkling 2 Mini（激活 5.4B，20 分）、K2 Horizon MoVA 36B A4B（激活 4B，14 分）和 Gemma 4 26B A4B（激活 3.8B，4 分）。</li><li>相比 Qwen3.8 27B 的提升来自智能体和科学评测：提升最大的是 Terminal-Bench 4.1（+16 分）和 CritPt v2（+10 分），HLE-Diamond 是唯一实质性退步（-4 分）。在同尺寸模型中，它在 AA-Briefcase 上领先（1,486 Elo）。</li><li>Qwen4 35B A3B 每任务成本 $0.55，约为 Qwen3.8 27B 的 1/6，与 Inkling 2 Mini 大致相同，尽管使用了更多输出令牌：Qwen3.8 27B 每任务成本 $3.53，Inkling 2 Mini 为 $0.59。更低的成本来自第一方定价：每 1M 输入/输出令牌 $0.06/$0.36，缓存命中价格为 $0.003</li></ul><p>关键模型细节：</p><ul><li>上下文窗口：1M 令牌（Qwen3.8 27B 为 256K）</li><li>尺寸：35B 总参数 / 3B 激活 MoE，外加 20B n-gram 嵌入和 2B MTP（总计 57B）</li><li>多模态：文本、图像和视频输入，文本输出</li><li>许可证：Apache 2.0</li><li>定价：阿里云上每 1M 输入/输出令牌 $0.06/$0.36，缓存命中价格为 $0.003</li></ul><p><a href="https://x.com/ArtificialAnlys/status/2128682939198374000">https://x.com/ArtificialAnlys/status/2128682939198374000</a></p></blockquote><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz">https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz</a></p>]]></content:encoded>
+      <category>AI 模型</category>
+      <pubDate>Fri, 04 Dec 2026 03:13:04 GMT</pubDate>
+      <guid isPermaLink="false">nd9c2jktrnbqzcybrwsp9wqhz</guid>
+      <author>noreply@aihot.news (通义千问 / Qwen)</author>
+    </item>
+    <item>
+      <title><![CDATA[Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s]]></title>
+      <link>https://aihot.news/items/kpfau9nz82dhl4016wab9t01u</link>
+      <description><![CDATA[<p>千问官方转发 SGLang 的支持公告，确认 Qwen4-35B-A3B 继承 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构，可本地运行。SGLang 在 cc=1 下实测解码速度为 RTX 5090 512.1 tok/s、RTX PRO 6000 435.7 tok/s、DGX Spark 104.1 tok/s；另通过 Paged Experts 让 16 GB NVIDIA GPU 也能运行，16 GB Blackwell 上达 102 tok/s，建议搭配 64 GB 主机内存。</p>
+<p>🔗 <a href="https://x.com/Alibaba_Qwen/status/2128684188610261276">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/kpfau9nz82dhl4016wab9t01u">https://aihot.news/items/kpfau9nz82dhl4016wab9t01u</a></p>]]></description>
+      <content:encoded><![CDATA[<p>确实如此！😆 感谢 @sgl_project 的快速支持。在本地运行并享受吧。👀</p><blockquote><p>引用 @sgl_project：</p><p>Qwhen is Qnow!!</p><p>Qwen4-35B-A3B 继承了 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构，并再次提升了本地设备上高效、强大模型的标准。</p><p>SGLang 在 cc=1 下的解码速度，使用 @radixark NVFP4 + DFlash2：</p><ul><li>RTX 5090：512.1 tok/s</li><li>RTX PRO 6000：435.7 tok/s</li><li>DGX Spark：104.1 tok/s</li></ul><p>我们还实现了 Paged Experts，因此 16 GB 的 NVIDIA GPU 也能运行它（我们在 16 GB Blackwell 上达到了 102 tok/s）。理想情况下搭配 64 GB 主机内存。</p><p>用 SGLang 运行愉快！</p><p><a href="https://x.com/sgl_project/status/2128676813497135222">https://x.com/sgl_project/status/2128676813497135222</a></p></blockquote><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/kpfau9nz82dhl4016wab9t01u">https://aihot.news/items/kpfau9nz82dhl4016wab9t01u</a></p>]]></content:encoded>
+      <category>AI 产品</category>
+      <pubDate>Fri, 04 Dec 2026 02:53:54 GMT</pubDate>
+      <guid isPermaLink="false">kpfau9nz82dhl4016wab9t01u</guid>
+      <author>noreply@aihot.news (通义千问 / Qwen)</author>
+    </item>
+    <item>
+      <title><![CDATA[Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行]]></title>
+      <link>https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu</link>
+      <description><![CDATA[<p>Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。</p>
+<p>🔗 <a href="https://x.com/UnslothAI/status/2128672937003917660">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu">https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Qwen4 35B-A3B 现在可以在本地运行了！✨</p><p>通过 Unsloth Dynamic GGUF，在 18GB 内存上运行。</p><p>Qwen4-35B 是目前同尺寸中最强的模型。我们还上传了 MLX 量化版本。通过 Unsloth Desktop 运行可实现自动卸载。</p><p>GGUF：<a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" target="_blank" rel="noopener noreferrer nofollow">huggingface.co/unsloth/Qwen4-…</a><br>指南：<a href="https://unsloth.ai/docs/models/qwen4" target="_blank" rel="noopener noreferrer nofollow">unsloth.ai/docs/models/qwen4</a></p><blockquote><p>引用 @Alibaba_Qwen：</p><p>Qwen4-35B-A3B 以 Apache 2.0 协议开放权重，随时准备应对你的真实世界任务！🎉</p><p>⚡ Qwen4-35B-A3B：</p><ul><li>原生多模态 MoE 模型（总参数 35B，激活参数 3B），原生上下文长度 1M token。</li><li>性能超越稠密模型 Qwen3.8-27B，并以约 1/3 的规模达到 Qwen3.8-Flash-Next 的水平。</li><li>增强了面向专业任务的智能体能力，在长文档分析、企业知识库和边缘部署等实际场景中表现出色。</li></ul><p>量化后可在单张 GPU 上运行。试用该模型并开始构建。👇<br>- Hugging Face：<br><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer nofollow">huggingface.co/Qwen/Qwen4-35B…</a><br>- ModelScope：<br><a href="https://modelscope.cn/models/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer nofollow">modelscope.cn/models/Qwen/Qwe…</a></p><p><a href="https://x.com/Alibaba_Qwen/status/2128672205282435077">https://x.com/Alibaba_Qwen/status/2128672205282435077</a></p></blockquote><p><img src="https://aihot.news/api/img-proxy?u=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHYqQlhGbwAERXfe.jpg&amp;mode=full&amp;exp=1797379200&amp;sig=4aaaa66ee0f50f08" alt="" loading="lazy" decoding="async"></p><p>—— 本文由 AIHOT 聚合整理，完整版与更多 AI 动态见 <a href="https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu">https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu</a></p>]]></content:encoded>
+      <category>AI 产品</category>
+      <pubDate>Fri, 04 Dec 2026 02:09:11 GMT</pubDate>
+      <guid isPermaLink="false">r5lkdmfkd21ij28hz1grhotyu</guid>
+      <author>noreply@aihot.news (Unsloth)</author>
+    </item>
+    <item>
+      <title><![CDATA[Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫]]></title>
+      <link>https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh</link>
+      <description><![CDATA[<p>Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh">https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 00:35:52 GMT</pubDate>
+      <guid isPermaLink="false">dc1hnvve5qwfme72tu6bjuwdh</guid>
+      <author>noreply@aihot.news (TechCrunch：AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文]]></title>
+      <link>https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa</link>
+      <description><![CDATA[<p>阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。</p>
+<p>🔗 <a href="https://huggingface.co/blog/qwen4">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa">https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa</a></p>]]></description>
+      <category>AI 模型</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">qstci8ya2akqdfr6xtc3nynqa</guid>
+      <author>noreply@aihot.news (Hugging Face 官方团队博客)</author>
+    </item>
+    <item>
+      <title><![CDATA[Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比]]></title>
+      <link>https://aihot.news/items/oc3bmsuf0nogeb0ov3mvxmhha</link>
+      <description><![CDATA[<p>Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。</p>
+<p>🔗 <a href="https://www.recraft.ai/blog/flux-3-1-image">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/oc3bmsuf0nogeb0ov3mvxmhha">https://aihot.news/items/oc3bmsuf0nogeb0ov3mvxmhha</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">oc3bmsuf0nogeb0ov3mvxmhha</guid>
+      <author>noreply@aihot.news (Recraft 自有模型与设计产品)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省]]></title>
+      <link>https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc</link>
+      <description><![CDATA[<p>OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。</p>
+<p>🔗 <a href="https://openrouter.ai/blog/insights/ai-coding-agents/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc">https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">ih2qaor2jm39ytx1whcloy0cc</guid>
+      <author>noreply@aihot.news (OpenRouter：Announcements)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史]]></title>
+      <link>https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8</link>
+      <description><![CDATA[<p>OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。</p>
+<p>🔗 <a href="https://openrouter.ai/blog/tutorials/agent-memory/">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8">https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">g7wvhko57mnad1e9ywaio0he8</guid>
+      <author>noreply@aihot.news (OpenRouter：Announcements)</author>
+    </item>
+    <item>
+      <title><![CDATA[Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持]]></title>
+      <link>https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap</link>
+      <description><![CDATA[<p>Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。</p>
+<p>🔗 <a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap">https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">bqy7fgy3szg6ibqtwh6df2eap</guid>
+      <author>noreply@aihot.news (vLLM 官方博客)</author>
+    </item>
+    <item>
+      <title><![CDATA[实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现]]></title>
+      <link>https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1</link>
+      <description><![CDATA[<p>作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。</p>
+<p>🔗 <a href="https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA">阅读原文</a></p>
+<p>via AIHOT · <a href="https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1">https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1</a></p>]]></description>
+      <category>AI 模型</category>
+      <pubDate>Thu, 03 Dec 2026 23:54:13 GMT</pubDate>
+      <guid isPermaLink="false">uepa6z2ds4czrd90eom9kg1c1</guid>
+      <author>noreply@aihot.news (公众号：数字生命卡兹克)</author>
+    </item>
+  </channel>
+</rss>

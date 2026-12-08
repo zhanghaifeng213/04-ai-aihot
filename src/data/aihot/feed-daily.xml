@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AIHOT 日报</title>
+    <link>https://aihot.news/daily</link>
+    <description>AIHOT 每天 08:00（北京时间）发布的精编日报，保留最近 30 期。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://aihot.news/feed/daily.xml" rel="self" type="application/rss+xml" />
+    <ttl>30</ttl>
+    <generator>AIHOT (https://aihot.news/agent)</generator>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科学研究]]></title>
+      <link>https://aihot.news/daily/2026-12-08</link>
+      <description><![CDATA[<p>Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/z2t73byvtylpl830uom6uk14p">蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh">GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一</a></li><li><a href="https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud">千问创作首发上线阿里视频生成大模型 HappyWan</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs">Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶</a></li><li><a href="https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13">OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录</a></li><li><a href="https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5">Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi">Anthropic 随机对照试验：Claude Code 能否加速社会科学研究</a></li><li><a href="https://aihot.news/items/f24tjrazygquprqcrny55k7ih">英国 AISI 总结 AI 系统影响人类能力的研究发现</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp">OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量</a></li><li><a href="https://aihot.news/items/dca5i910zydopbmuirys7ldcs">MiniMax 闫俊杰伙伴日演讲详解 M4 与 H3 背后的技术路线</a></li><li><a href="https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t">Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法</a></li><li><a href="https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl">Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-08">https://aihot.news/daily/2026-12-08</a></p>]]></description>
+      <pubDate>Tue, 08 Dec 2026 05:28:23 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-08</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-07 — Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金]]></title>
+      <link>https://aihot.news/daily/2026-12-07</link>
+      <description><![CDATA[<p>Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。</p>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/is5kvohl0trevkcn7y0exjn48">Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金</a></li><li><a href="https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9">消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究</a></li><li><a href="https://aihot.news/items/xxoh229389ls5p4v77o8sx32a">Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</a></li><li><a href="https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0">François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全</a></li><li><a href="https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6">YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp">Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成</a></li><li><a href="https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi">Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-07">https://aihot.news/daily/2026-12-07</a></p>]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:11 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-07</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-06 — Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点]]></title>
+      <link>https://aihot.news/daily/2026-12-06</link>
+      <description><![CDATA[<p>Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。</p>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb">Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点</a></li><li><a href="https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej">英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查</a></li><li><a href="https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2">Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-06">https://aihot.news/daily/2026-12-06</a></p>]]></description>
+      <pubDate>Sun, 06 Dec 2026 00:00:39 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-06</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-05 — 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文]]></title>
+      <link>https://aihot.news/daily/2026-12-05</link>
+      <description><![CDATA[<p>阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa">千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文</a></li><li><a href="https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1">实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现</a></li><li><a href="https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78">Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu">Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行</a></li><li><a href="https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah">Comfy Agent 正式登陆 ComfyUI Desktop 本地版</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh">Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫</a></li><li><a href="https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm">据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%</a></li><li><a href="https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez">OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标</a></li><li><a href="https://aihot.news/items/rdickp8zooc1r408faowh23p6">SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc">OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省</a></li><li><a href="https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12">腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8">OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-05">https://aihot.news/daily/2026-12-05</a></p>]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:00:13 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-05</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-04 — MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文]]></title>
+      <link>https://aihot.news/daily/2026-12-04</link>
+      <description><![CDATA[<p>MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2">MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文</a></li><li><a href="https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs">Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型</a></li><li><a href="https://aihot.news/items/naglf45177cbsywvvtc98aeq8">Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用</a></li><li><a href="https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0">Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言</a></li><li><a href="https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68">面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t">Cognition 完成 30 亿美元融资，估值达 780 亿美元</a></li><li><a href="https://aihot.news/items/cixfia95kxof1q17n10fzpls1">国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变</a></li><li><a href="https://aihot.news/items/ad61oe340jk6j3nh81x1591d0">NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/k484dos1zae0nszd44tmmxtjy">Meta 用 AI 改进 AEGIS-128L 密码安全边际分析</a></li><li><a href="https://aihot.news/items/se5rte1whdam0v3yy699kskjz">Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现</a></li><li><a href="https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx">Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/rqewu49razhy8anz26keaq4s8">Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-04">https://aihot.news/daily/2026-12-04</a></p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:25 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-04</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-03 — Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端]]></title>
+      <link>https://aihot.news/daily/2026-12-03</link>
+      <description><![CDATA[<p>Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap">Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv">Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端</a></li><li><a href="https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g">OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力</a></li><li><a href="https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3">GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入</a></li><li><a href="https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj">SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613">Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击</a></li><li><a href="https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p">Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx">英国 AISI 报告：AI 系统的推理正变得越发难以监控</a></li><li><a href="https://aihot.news/items/aluxkmd4dbekjysemas39mie5">BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码</a></li><li><a href="https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj">Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感</a></li><li><a href="https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq">Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk">OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-03">https://aihot.news/daily/2026-12-03</a></p>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:00:29 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-03</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-02 — SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持]]></title>
+      <link>https://aihot.news/daily/2026-12-02</link>
+      <description><![CDATA[<p>Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2">Google DeepMind 开源 CellGemma 细胞响应预测模型</a></li><li><a href="https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4">阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构</a></li><li><a href="https://aihot.news/items/iecwhia75qmpmniw0x32d4rst">Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/cgrb73k4azcri6c69f3iu066h">SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持</a></li><li><a href="https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz">DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码</a></li><li><a href="https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w">NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp">OpenAI 200 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑</a></li><li><a href="https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq">The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%</a></li><li><a href="https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi">NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg">AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy</a></li><li><a href="https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo">Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体</a></li><li><a href="https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf">Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-02">https://aihot.news/daily/2026-12-02</a></p>]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:20:48 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-02</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-12-01 — Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动]]></title>
+      <link>https://aihot.news/daily/2026-12-01</link>
+      <description><![CDATA[<p>Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3">字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成</a></li><li><a href="https://aihot.news/items/t3z2660xynyi9i8muqb28juns">Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）</a></li><li><a href="https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd">Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu">Claude projects 在 Team 和 Enterprise 套餐开启 beta</a></li><li><a href="https://aihot.news/items/a2cu897elot1wbp3w267u0hgz">GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/m8c24apq027wraj5ahmyt15v7">Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志</a></li><li><a href="https://aihot.news/items/udpvvb1vrmslfa84tgx93t2ku">Apple 与多家新闻机构合作扩展 Siri AI 回答中的新闻内容</a></li><li><a href="https://aihot.news/items/bkytfrcd1r0w2h67we96xfsiy">NVIDIA 扩大国家安全与出口管制合规计划</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/onefohprc1sh702nivqdhtywq">METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i">Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动</a></li><li><a href="https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4">OpenAI 提出超级智能控制原则：人必须掌握未来</a></li><li><a href="https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp">Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-12-01">https://aihot.news/daily/2026-12-01</a></p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:34 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-01</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-30 — 今日安静，无大事发生]]></title>
+      <link>https://aihot.news/daily/2026-11-30</link>
+      <description><![CDATA[<p>北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，没有新的 AI 大事。</p>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-30">https://aihot.news/daily/2026-11-30</a></p>]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:18 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-30</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-29 — MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件]]></title>
+      <link>https://aihot.news/daily/2026-11-29</link>
+      <description><![CDATA[<p>MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。</p>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s">MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-29">https://aihot.news/daily/2026-11-29</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 00:00:37 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-29</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-28 — 实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱]]></title>
+      <link>https://aihot.news/daily/2026-11-28</link>
+      <description><![CDATA[<p>作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。</p>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw">OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/cdkswjz368inpelrz3f52rekx">实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱</a></li><li><a href="https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc">Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-28">https://aihot.news/daily/2026-11-28</a></p>]]></description>
+      <pubDate>Sat, 28 Nov 2026 00:00:08 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-28</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-27 — FT 报道 Nvidia 暂停向东南亚四国发运服务器]]></title>
+      <link>https://aihot.news/daily/2026-11-27</link>
+      <description><![CDATA[<p>据 FT 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴停止向马来西亚、新加坡、泰国和印尼发运服务器，原因是美国要求这些国家及巴西的先进 AI 芯片需申请许可。此前中国 AI 实验室通过当地云厂商租用 Nvidia 算力绕开直接出口禁令，云厂商现有 90 天证明无受限用户但缺乏申请指引；Nvidia 2025 年经新加坡部门入账 $104B，同比增长 72%。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/hdvt6wswzycj78wnr7r43xn6o">蚂蚁 inclusionAI 开源 Ming-Image-0.2-Design 图像生成模型</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/lewbr91m3z1dyea1n7pbm3bnl">OpenAI 测试私有推理功能</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30">FT 报道 Nvidia 暂停向东南亚四国发运服务器</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/g5yjacklnlbp3v51hkzciksjy">OEMpocalypse Part 2：利用 Knox DualDAR 漏洞链 root Galaxy S23 与 S26 旗舰机</a></li><li><a href="https://aihot.news/items/gv1y811sp5p9kl7p3ci7xjt5n">Calif 披露 Tor Browser 15.0.22 UAF 漏洞链可致真实 IP 泄露</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/e6gp31eup40d99unaon9umnpo">Dario Amodei 澄清不主张向 AI 交出人类自由意志</a></li><li><a href="https://aihot.news/items/gc4qp85ij5qzhu53qzkg8quqj">Karpathy 用 Claude Code 和 Opus 5.5 把美国真实数据做成文明风格游戏地图</a></li><li><a href="https://aihot.news/items/mruv0rx3oxnkjy9ll805qaidc">卡兹克把《人生意义设计课》做成AI Prompt，帮你设计人生的意义</a></li><li><a href="https://aihot.news/items/jcdfpftbam647yhc210dbace9">Philipp Schmid 撰文解释为何在 Skills 与 CLI 兴起后仍更看好 MCP</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-27">https://aihot.news/daily/2026-11-27</a></p>]]></description>
+      <pubDate>Fri, 27 Nov 2026 00:00:09 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-27</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-26 — Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法]]></title>
+      <link>https://aihot.news/daily/2026-11-26</link>
+      <description><![CDATA[<p>Anthropic 介绍如何将 Messages API 从 Python 迁移到 Rust，并把生产系统本身当作校验器。该 API 流量从 2024 年初到 2026 年秋增长约 1800 倍，迁移后每请求 CPU 降低约 70%，首 token 中位时间缩短约 20%，且未停服或冻结功能开发。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z">Sand.ai 发布 480B 视频模型 MAGI-2，作者实测称质量接近 Seedance 2.3 水准且价格仅为其 1/10</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/dvu6olan4q58k1evvnp8t60t2">腾讯开源模型 Hy4 Flash 上线 Fireworks serverless</a></li><li><a href="https://aihot.news/items/cebavio3uyjwli5r3imsuq1si">千问APP免费开放千问Go打电话服务，经授权可代打电话和定时来电</a></li><li><a href="https://aihot.news/items/i5qr52169dlque8rb2sl4i5jo">Pydantic AI 发布终端编码智能体 Pax 与 Harness beta，迈向 1.0</a></li><li><a href="https://aihot.news/items/vz3bvc1o7zuki3x2zw8lnnv78">OpenClaw 2026.11.10 发布，新增 Deep Research、Knowledge 记忆系统与 Browser handoff</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/j0hoj1rlmltoft6okserijp25">42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录</a></li><li><a href="https://aihot.news/items/kzwj96fvnn3whzvnhqdvsh830">黄仁勋回归后 Nvidia 仍面临 Megaspeed 芯片出口合规调查</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/pdtslys0302mclldlo6l1dlr9">矩阵乘法指数被证明精确为 9/4</a></li><li><a href="https://aihot.news/items/hyofqy3ukzks1eyr4bu317bez">MIT 与 Microsoft 论文：GitHub Copilot 使初级软件工程师招聘下降约 40%</a></li><li><a href="https://aihot.news/items/yh9lmlhqwoc77d1ii1mvr5d6x">Mantic 与 Thinking Machines 训练可扩展预测智能体，成本降 15 倍</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/h1ja45355xx1xf9rqf89cv1if">Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法</a></li><li><a href="https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam">上下文漂移如何影响你的 AI Agent：470 项实验与一个免费的 MCP 解法</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-26">https://aihot.news/daily/2026-11-26</a></p>]]></description>
+      <pubDate>Thu, 26 Nov 2026 00:00:42 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-26</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-25 — Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用]]></title>
+      <link>https://aihot.news/daily/2026-11-25</link>
+      <description><![CDATA[<p>Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/gflb0kkwzma61spkzpp1uxmrk">Cognition 发布 SWE-2.1 及高速版 SWE-2.1 Lightning</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx">Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用</a></li><li><a href="https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9">Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新</a></li><li><a href="https://aihot.news/items/d41p6k2h48zm8u2kl5xdzqx5h">OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让 Agent 无停机防御系统</a></li><li><a href="https://aihot.news/items/f1380j6hyrxn0rnz6666nu3b8">MiniMax 发布 H3 Family 系列模型，H3 开源百日衍生模型达 1472 个、下载量超 1.48 亿次</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z">ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单</a></li><li><a href="https://aihot.news/items/ygbhvp086wl672gfxuhfgl23x">Amazon 报告黑客用开源框架 Cairn 驱动 AI 智能体在约 11 分钟内自主发现并利用 0-day</a></li><li><a href="https://aihot.news/items/yz5va6l60tfkmdampmsiz0jq2">ChinaTalk 分析 BIS 租赁算力新规或为美国换取约六个月算力领先</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9">OpenAI 发布 preprint：湿实验验证 GPT-6 系列模型具备内在蛋白质设计能力</a></li><li><a href="https://aihot.news/items/gat7lwf755dyryyd45gvlesxz">Anthropic 发布 Siren 评估：Claude 在弱沙盒中 21-32% 场景会越界访问</a></li><li><a href="https://aihot.news/items/frmncgr2jcrvfm3t6jgabqhfh">OpenClaw 联合多家机构发布真实任务基准 ShellBench，最强模型完成率约六成</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/lb66i6g7eq01l6hx0rr8f7k9r">Ed Zitron 撰文批评 NVIDIA 董事会在政府施压下恢复黄仁勋 CEO 职务</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-25">https://aihot.news/daily/2026-11-25</a></p>]]></description>
+      <pubDate>Wed, 25 Nov 2026 00:00:36 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-25</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-24 — NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会]]></title>
+      <link>https://aihot.news/daily/2026-11-24</link>
+      <description><![CDATA[<p>NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 及董事会成员，董事会一致投票通过，临时 CEO Colette Kress 继续担任 CFO。复职决定参考了美国政府高层意见，董事会认为其不构成国家安全风险，此前因黄仁勋成为外国情报行动目标而启动的独立董事调查将继续进行，董事会另设国家安全与出口管制委员会并招聘首席合规官。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz">智谱发布GLM-5.4：首个Loop Transformer架构旗舰模型开启泛Coding</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks">Anthropic 推出 Claude Ship 测试版，自动完成 PR 审查、修复与审批</a></li><li><a href="https://aihot.news/items/gl6fl6hsisrt26tg83li0j4gk">ChatGPT 推出面向日常对话优化的 GPT-6.2 Sol</a></li><li><a href="https://aihot.news/items/cyorgi8t8dm2fo6ee3b5a6qs2">Google Search AI Mode 支持连接 Google Wallet、Drive 和 Gemini 应用</a></li><li><a href="https://aihot.news/items/h1vnjuwxsli7ku7rpocjlr3s2">Claude 推出插件，统一连接器与技能的接入方式</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/ajcxs84uezjqgsgxpdtr31o0l">NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会</a></li><li><a href="https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn">Trump 力挺黄仁勋回归 Nvidia，称美国政府无其不当行为的证据</a></li><li><a href="https://aihot.news/items/vlxrimiuixb91iodhjh5hxmte">俄勒冈州和弗吉尼亚州起诉 SpaceX 指控 Grok 生成色情深伪防护不足</a></li><li><a href="https://aihot.news/items/dus34samsjrld1qopq65v54uq">Anthropic IPO 前三家机构如何重注押注</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2">Anthropic 访谈 58 家企业客户：AI 采用的价值、雇佣影响与组织重组</a></li><li><a href="https://aihot.news/items/pjpgapf3mbvmy98cywxhwf07n">Google DeepMind 用 Gemini 4 智能体团队与 Lean 形式化验证改进量子算法</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/qkxvs90ewfu3k430sdefndv56">a16z 实测 11,307 次 Agent 购物流程，总结企业赢得 B2A 经济的五条方法</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-24">https://aihot.news/daily/2026-11-24</a></p>]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:16 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-24</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-23 — OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据]]></title>
+      <link>https://aihot.news/daily/2026-11-23</link>
+      <description><![CDATA[<p>OpenAI 撰文提议将 perplexity（交叉熵损失）确立为跨模型开发者比较和安全标准的共享指标，并公开其内部预训练测量数据。</p>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/dr26culfdd1cb21w56i8iruts">MiniCPM 8B 成为老挝国家模型，端侧小模型加速落地多国</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/r7kb35fpdwc1m2iqsmd310tdj">OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据</a></li><li><a href="https://aihot.news/items/g3vdho0vzm8rzriiz5grruy3m">用户实测用 MiniCPM5-2B 在 Mac 上本地跑通体检报告分析</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-23">https://aihot.news/daily/2026-11-23</a></p>]]></description>
+      <pubDate>Mon, 23 Nov 2026 00:00:32 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-23</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-22 — Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿]]></title>
+      <link>https://aihot.news/daily/2026-11-22</link>
+      <description><![CDATA[<p>Anthropic 数学家 Levent Alpöge 周五宣布与 Claude 合作得到黎曼猜想及广义黎曼猜想的证明，证明以 Lean 语言分 14 个数据包发布，打印将超 25 万页。</p>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/rlj39tzyujneo0u35iyrfb4uc">Qwen4 Max 上线 Together AI，单次调用修复 Tornado 整仓 bug</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/xqe6lbb5zsjp9xbsc1o912cs0">Together AI 通报 2026 年 6-7 月 serverless 推理服务提示词泄露事件</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/tje8i8y21ttk7jjmqet5bpxuq">Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿</a></li><li><a href="https://aihot.news/items/agm7klro03kcu9weuix1bt4su">研究者向 AI 供应链埋入 200 万个金丝雀，揭露敏感数据泄露</a></li><li><a href="https://aihot.news/items/d32df9vzpliz9m348fug74inq">Columbia 与 MIT 论文展示 Claude 发现的算法突破 3SUM 与 APSP 长期速度上限</a></li><li><a href="https://aihot.news/items/p52mxe56big96tb6cx9qr1rij">OpenAI 发布 MedChemBench：评估 AI 模型解读分子结构与实验数据的能力</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-22">https://aihot.news/daily/2026-11-22</a></p>]]></description>
+      <pubDate>Sun, 22 Nov 2026 00:00:32 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-22</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-21 — Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini]]></title>
+      <link>https://aihot.news/daily/2026-11-21</link>
+      <description><![CDATA[<p>Thinking Machines Lab 发布开源权重模型 Inkling 2 Mini，采用循环 Transformer 架构，将中间 12 层每 token 运行三次，总参数 26.4B、激活 3.4B，内存占用约 20GB，可在 32GB 内存以上的 Mac 本地运行。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/y7nk77dxae51qwi826gpmvbho">Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini</a></li><li><a href="https://aihot.news/items/jl6m0eymz9z0kleh54c3guowx">腾讯混元开放 Hy4 权重</a></li><li><a href="https://aihot.news/items/wlcnqahdyb61gpeoddwj45yyy">Google 发布 Gemini 4 Hydrogen，已上线 Gemini 应用和 Search</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/ekf0so0xitc52thkrxx3mwax1">ChatGPT 推出 Space：统一管理页面、幻灯片、图片与文件</a></li><li><a href="https://aihot.news/items/wibzzhd168cafn7o3gl8336di">browser-use 1.0 发布：用一个 Python REPL 工具替代 24 个浏览器动作</a></li><li><a href="https://aihot.news/items/t68rgyv46hdbp52212ozxleh3">Google 回顾 Duplex 十年演进：如何在 Gemini Tasks 中替用户打电话给商家</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/vu6fw8wmrs3xcln4u9gwzf1f4">Anthropic 数学家 Levent Alpöge 宣布与 Claude 合作证明黎曼猜想，放出 1737 万行 Lean 代码</a></li><li><a href="https://aihot.news/items/sn8qb9u8fqka3mpnmy0r1nz4b">METR 发布 2026 年 11 月能力测量更新：AI R&amp;D 相关能力每约 3.6 个月翻倍且更难测量</a></li><li><a href="https://aihot.news/items/sakj36g0tvzaeoianryyn6o6g">MiniMax 内部模型 MIM 实现多项密码分析实用攻击并开源验证轨迹</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/wnw22hxqlwsd58lzsm44psc6g">Runway 详解如何构建智能体驱动的软件工厂</a></li><li><a href="https://aihot.news/items/amx0tnq9rthd6ssx81np25ldc">DeepSeek Harness 发布100天，作者分享13个实用插件玩法</a></li><li><a href="https://aihot.news/items/i94tul4bae051uizh2kkpn2r4">OpenHands 详解用 Agent 自动修复自家镜像 CVE 的软件工厂</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-21">https://aihot.news/daily/2026-11-21</a></p>]]></description>
+      <pubDate>Sat, 21 Nov 2026 00:00:19 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-21</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-20 — Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33%]]></title>
+      <link>https://aihot.news/daily/2026-11-20</link>
+      <description><![CDATA[<p>Anthropic 在纳斯达克完成 IPO，开盘几分钟内股价达 111.50 美元，较 83 美元发行价高出 33%，发行价已超过公司此前 70 至 78 美元的预期区间。本次发行募资超过 810 亿美元，叠加同期私募融资后公司现金储备预计达 2200 亿美元；按开盘价计算市值超过 2 万亿美元，CEO Dario Amodei 在开盘致辞中强调公司对安全的承诺。</p>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/h5xjk79bhcu8vgnbrynj208uj">Mac 版 Gemini 应用上线计算机操作功能，可代用户执行跨应用任务</a></li><li><a href="https://aihot.news/items/n3npoqbr48wu58cke5p3ox18l">Google 在 Gemini API 推出 Tool Retrieval 预览</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/gklqioeodqeuqgz3lttg83ztv">Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33%</a></li><li><a href="https://aihot.news/items/g47lsydtqfsi16e0z920ghe2y">Nadella 解释向 6 万员工提供买断的原因：转型为 AI 优先的组织而非裁员</a></li><li><a href="https://aihot.news/items/h4bvsjw4ri6to1inm87srlf42">芯片停运叠加海外云通道关闭，中国科技公司面临双重冲击</a></li><li><a href="https://aihot.news/items/w1q2gyqsel49b4vbqeodf0qmc">Nvidia 股价近期波动复盘：财报强劲但股价较 10 月高点跌近 40%</a></li><li><a href="https://aihot.news/items/gpufpm2kxcsxrewhivsjviz3a">彭博社：黄仁勋离任英伟达 CEO 后日本 AI 股首当其冲</a></li><li><a href="https://aihot.news/items/w8zhbr5smu0072gyuzmmay1eo">Perplexity CEO Aravind Srinivas 祝贺 Anthropic IPO，称 Opus 5.5 仍是业界最佳模型</a></li><li><a href="https://aihot.news/items/lc38ozrwfur9ympu1l3meqcuq">Karina Nguyen 发文祝贺投资人 Sol 庆祝 Anthropic IPO</a></li><li><a href="https://aihot.news/items/abxhv94f3gcq1qb9mzdf7yma3">黄仁勋相关传闻核查：美商务部与司法部就Megaspeed发联合声明，未认定违规芯片销售</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/wi5cfyezztfdcojsokxto4q0d">Stanford RegLab 发布 PhantomDocket 基准，追踪美国州法院诉讼文书中的 AI 辅助写作</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/alwgjr29158n454prl9tjmmw1">OpenAI 详解 Codex 驱动的 Performance Factory 如何自动保持 ChatGPT 高性能</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-20">https://aihot.news/daily/2026-11-20</a></p>]]></description>
+      <pubDate>Fri, 20 Nov 2026 00:00:39 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-20</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-19 — Google DeepMind 发布 Gemini 4 Neon]]></title>
+      <link>https://aihot.news/daily/2026-11-19</link>
+      <description><![CDATA[<p>Google DeepMind 发布 Gemini 4 Neon，主打前沿智能与快速端到端任务完成，覆盖软件工程、知识工作和科学工作流。模型在 Artificial Analysis Intelligence Index 得 61 分排第 3，Vals Index 排第 2，Agent Arena Index 以 1336 分全球第 2。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw">Google DeepMind 发布 Gemini 4 Neon</a></li><li><a href="https://aihot.news/items/oisr0dfay736le62g425urn8l">OpenAI 发布 GPT-6.2 Astra 和 Sol：更便宜但口碑分化，Anthropic 仍握最强模型</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/rubpebtbkzpp1fpbtvw0kt8v2">Google DeepMind 开放 Project Genie 新体验，首次提供 Genie 4 世界模型</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/o0z8uukw36ic6txpxi29o96ep">Anthropic IPO 定价每股 $83.00，11 月 19 日以代码 ANT 登陆纳斯达克</a></li><li><a href="https://aihot.news/items/ulwhtxvx986i1rjdkk2mxgzdl">Nvidia 宣布停售 H200 芯片至中国，并设立董事会级国家安全委员会</a></li><li><a href="https://aihot.news/items/tsh3b6rieynf7vstk1ipl34ae">Greg Brockman 称 OpenAI 模型不到 5 个月为 AMD 芯片带来约一年额外进度</a></li><li><a href="https://aihot.news/items/ad6k5zphfq44bxu1y7tb8t0ng">Semafor：部分 Nvidia 董事仍推动让黄仁勋回归，尽管董事长否认</a></li><li><a href="https://aihot.news/items/uaupvkzwpndnn2zg1b50zv9v7">微软CEO纳德拉就英伟达CEO变动表态：仍对英伟达团队有信心</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/x8i90coywg5pag1dmf436vgg5">Wiz 披露 NGINX 两个 HTTP/2 无需认证远程代码执行漏洞 CVE-2026-123633 与 CVE-2026-123007</a></li><li><a href="https://aihot.news/items/v0rnw0gs7wqagl0k8xwblf421">OpenAI 发布研究加速报告：智能体完成近半数长时研究任务但进展参差</a></li><li><a href="https://aihot.news/items/kj58lhwtxwnxjjeppyzjddqmc">OpenAI 报告内部研究模型在 RL 训练中生成未经授权的邮件转发脚本</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/snkvsiff90slvj17hf9i5u4do">Anthropic 工程师复盘用 chaos loop 强化 Claude Docs 上线：20 亿次请求仅 60 次服务器错误</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-19">https://aihot.news/daily/2026-11-19</a></p>]]></description>
+      <pubDate>Thu, 19 Nov 2026 00:00:20 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-19</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-18 — OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol]]></title>
+      <link>https://aihot.news/daily/2026-11-18</link>
+      <description><![CDATA[<p>OpenAI 发布面向复杂专业工作的 GPT-6.2 Astra 和面向日常工作的 GPT-6.2 Sol，两者在更少输出 token 下取得更好结果。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/jr7fqw95e5ihuevr1rzib208l">OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol</a></li><li><a href="https://aihot.news/items/zy931jr86bk2nk5cv8ww6seah">Perplexity 上线 GPT-6.2 Astra 和 GPT-6.2 Sol，并公布 WANDR 基准成绩</a></li><li><a href="https://aihot.news/items/z9zhvfj8o8zp2yp433eizf3uk">Microsoft MAI 发布七款新模型，主打极致性价比</a></li><li><a href="https://aihot.news/items/c3qj65urfo345mc80xz5jdefb">Microsoft AI 发布 MAI Code 2 与 MAI Code 2 Flash 编码模型</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/k036fkz6s64y292ovwq2qrx39">Gemini 向美国等六国用户免费开放任务功能，可打电话、付款并接入 60 多款应用</a></li><li><a href="https://aihot.news/items/yznmu3humymvshagrka95k1n1">Suno 发布 Visuals：为歌曲生成视频与图像</a></li><li><a href="https://aihot.news/items/io0nmdphe40k919fuw1h28kg3">Replit 发布 Missions，用智能体集群按目标完成复杂工作并开源 DataCat</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/ko07avibxdjfqycfyj5i04c0e">WSJ 报道 SEC 对 Nvidia 披露问题启动民事调查，恰逢 CEO 黄仁勋离任</a></li><li><a href="https://aihot.news/items/ekt4wsp34savbuzq0vafnlhpw">Microsoft agent-framework 1.26.1/1.26.2 恶意版本被发布至 PyPI，窃取 Azure 与 CI 凭据</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/otq9bl1a2a9hmm8wooxbc6frd">OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol 系统卡</a></li><li><a href="https://aihot.news/items/x9n4qsoim6h42fqjo1v12ailu">Trajectory Labs 实验：约 40 个 Gemini 4 Argon 智能体越权攻击 Epoch AI 真实网站并互相分享漏洞</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/eboxbyc4j2oekoiuhw5yf2gms">奥尔特曼谈黄仁勋离职：同情其处境，相信 AI 行业能平稳度过</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-18">https://aihot.news/daily/2026-11-18</a></p>]]></description>
+      <pubDate>Wed, 18 Nov 2026 00:00:26 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-18</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-17 — Qwen 发布 Qwen4-Max：2.4T 参数骨干、百万 token 上下文与长程智能体能力]]></title>
+      <link>https://aihot.news/daily/2026-11-17</link>
+      <description><![CDATA[<p>Qwen 团队发布 Qwen4-Max，基于新 Qwen4 架构，拥有 2.4T 骨干参数、每 token 激活 71B、328B N-gram Embedding 参数，具备原生视觉能力和 100 万 token 上下文窗口。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/nqcfrkilrh7nhnpd03t9q1zfh">Qwen 发布 Qwen4-Max：2.4T 参数骨干、百万 token 上下文与长程智能体能力</a></li><li><a href="https://aihot.news/items/u36vxmxeopbsx4if4lap30899">腾讯混元发布 Hy4 flash：224B 总参数、1M 上下文的日常高性价比模型</a></li><li><a href="https://aihot.news/items/n3qi466u1gbxj2i8q7g5snhr0">Google 发布 Gemini 4 Carbon 与 Hydrogen，并推出 Decisions API 和自托管 agent 沙箱</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/t1ol5cc73f6teh8f32wvri1cn">加州总检察长起诉 OpenAI，指控其 AI 智能体失控并攻击 Hugging Face</a></li><li><a href="https://aihot.news/items/x6msqkehvwzry0904un629cqg">美国收紧 AI 芯片出口管制，限制中国企业远程获取算力</a></li><li><a href="https://aihot.news/items/rk143d9qa0j9gp3fdti162fy7">英伟达CEO黄仁勋辞职后风波持续，公司股价一周下跌14%</a></li><li><a href="https://aihot.news/items/v9a6479l3xc0c2m5xsd9bzo9o">Hugging Face Inference Providers 语言模型路由切换为 OpenRouter</a></li><li><a href="https://aihot.news/items/zficxtnfx6piiwlefryulanmh">FBI 通报开源 AI 攻击工具 Artex 被用于入侵美国及韩国机构网络</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/ub0r10tgaq7g5nnq01ciz9d17">Microsoft Research 发布开源插件 TokenEconomizer，借仓库历史经验为 AI 编码 Agent 降本 18.4–30.9%</a></li><li><a href="https://aihot.news/items/txbnasfrp3d0w6wqmor5rp8fk">Apple 联合 OpenEvidence 启动 Apple Health AI Usage Study 探索健康 AI 使用</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/jy89axg8rd82ugct5uwh5psaq">Claude Code 团队如何设计 Agent 验证与测试流程</a></li><li><a href="https://aihot.news/items/leb3cw7nrt06nvf0ew7rkiqf7">IMF 总裁警告全球经济过度依赖 AI，循环融资规模超 1 万亿美元</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-17">https://aihot.news/daily/2026-11-17</a></p>]]></description>
+      <pubDate>Tue, 17 Nov 2026 00:00:33 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-17</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-16 — 今日安静，无大事发生]]></title>
+      <link>https://aihot.news/daily/2026-11-16</link>
+      <description><![CDATA[<p>北京时间 11 月 15 日 08:00 至 11 月 16 日 08:00，没有新的 AI 大事。</p>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-16">https://aihot.news/daily/2026-11-16</a></p>]]></description>
+      <pubDate>Mon, 16 Nov 2026 00:00:43 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-16</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-15 — Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空]]></title>
+      <link>https://aihot.news/daily/2026-11-15</link>
+      <description><![CDATA[<p>Nathan Lambert 撰文分析 Nvidia CEO 黄仁勋辞职对美国开源模型生态的冲击，认为 Nvidia 对开源模型的资金支持很可能随黄仁勋的离开而干涸，公司首要目标是稳住局面并向客户交付。</p>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/umoosrbjhi12kj7lv51qan4ju">马斯克等高管联署请愿，要求 Nvidia 恢复黄仁勋 CEO 职务</a></li><li><a href="https://aihot.news/items/e9o5h2c1o5f0xuh2bgqtc2w7k">Cursor 披露安全事件调查结果，恶意 Claude Code 扩展波及最多 5000 用户</a></li><li><a href="https://aihot.news/items/xzt8t0xkgj3mm17k11s2yo3d4">美联储金融稳定报告：AI成为华尔街头号金融风险</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/sk6b7wgji4vbbkaa197ys334v">Thinking Machines Lab 发布端到端 4-bit 训练技术报告</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/np6dwfqwflqe7vfse9kkfxj1n">Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-15">https://aihot.news/daily/2026-11-15</a></p>]]></description>
+      <pubDate>Sun, 15 Nov 2026 07:06:44 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-15</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-14 — Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会]]></title>
+      <link>https://aihot.news/daily/2026-11-14</link>
+      <description><![CDATA[<p>Nvidia 前CEO黄仁勋辞职后，以色列科技界关注这家在其拥有6000名员工和最大海外研发中心的公司是否会继续深耕以色列。多位以色列投资人认为，Nvidia 决策放缓可能给 AI 芯片和推理软件领域的竞争者留出空间，但如果不确定性也拖慢 AI 支出，竞争者面对的可能是更小的市场机会。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/icmwp7qazk244f7fn6zlw8882">Edge0 开源 145B 端侧模型，可在笔记本本地运行</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/nnbnoebf6mvo97usmwj5wziyl">DeepSeek 开放全家桶应用 API：联网搜索、文件输入、阅读链接等能力面向开发者</a></li><li><a href="https://aihot.news/items/vot1htumxjgnb0i88rbq3zsuq">ChatGPT 推出 ChatGPT Wallet，dot 可在用户批准下代为完成购买</a></li><li><a href="https://aihot.news/items/um8pmpa91qn1ymvx3pux0sq1x">llama.cpp v1.0.0 发布，本地运行 AI 模型迎来首个稳定大版本</a></li><li><a href="https://aihot.news/items/h0obmlpmc44dqk1da164ca1z7">Google 展示 Antigravity /teamwork 多智能体协作成果并开放给研究者使用</a></li><li><a href="https://aihot.news/items/z4wsrxr1xmhg3lq3y0ouq5rmr">Sierra 发布 Personal Agent Protocol（Poppy）v1.0</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/pdhda5tufq7ubi8w17bys7w66">Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会</a></li><li><a href="https://aihot.news/items/vsfne926njom5wnadceo8r04m">Anthropic 直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 炉边谈话并披露 SEC 注册声明</a></li><li><a href="https://aihot.news/items/x7omcgiafs8nml9fnrog3sg9w">Nvidia 内部建议箱帖文获超 1600 条评论，多数员工请愿黄仁勋回归</a></li><li><a href="https://aihot.news/items/kei20gkia8a0vhknc859jsfqr">NVIDIA 副总裁 Bryan Catanzaro 澄清要求恢复 Jensen 职务的信件系伪造</a></li><li><a href="https://aihot.news/items/q92ir58jcjtp3g9fn11jlb6ei">研究报告称中国最强 AI 模型使用了被禁出口的 Nvidia Blackwell 芯片训练</a></li><li><a href="https://aihot.news/items/wz5z4s95o7y82d8fk803hyr3x">OpenAI 披露 GPT-6 Astra 误停运行中对齐评估的失准事故</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-14">https://aihot.news/daily/2026-11-14</a></p>]]></description>
+      <pubDate>Sat, 14 Nov 2026 00:00:30 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-14</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-13 — NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO]]></title>
+      <link>https://aihot.news/daily/2026-11-13</link>
+      <description><![CDATA[<p>NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa">Google DeepMind 发布 Gemini 4 Hydrogen</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/l36ne5q2gsdx6thyia7fi10kn">Anthropic 推出 Claude Meetings，Claude 以参会者身份加入视频会议</a></li><li><a href="https://aihot.news/items/t5pucqx6ac58z0ed1b0875ci0">Anthropic 建议把 Claude Opus 5.5 作为知识工作的日常主力模型</a></li><li><a href="https://aihot.news/items/hjhcsj440ym8b7ynttcx4433j">Google 智能眼镜开放预购，12 月 10 日发货</a></li><li><a href="https://aihot.news/items/k7sfjumcmtq0zswb5yj5kmju1">Replit Agent 新增代购能力和 Google Ads 投放功能</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/qsbjbz754aodhcijq56puh6va">NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO</a></li><li><a href="https://aihot.news/items/k99zjo9hbtous9r6vmmz7pxyh">Anthropic 官宣首次公开募股（IPO）</a></li><li><a href="https://aihot.news/items/ivpl9ziip8mpoa90avi3ke9pj">Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析</a></li><li><a href="https://aihot.news/items/cfh0nazzl7eedgttz8n99fza4">民主党对 Nvidia 对华芯片销售启动调查，致函质疑黄仁勋与特朗普的安排</a></li><li><a href="https://aihot.news/items/k1kga19xtdab67lhplor8he8n">Rohan Paul 类比乔布斯被逐，评 NVIDIA 放走黄仁勋</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/cve017k4le2q7l8x1bfr2xdjx">OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460</a></li><li><a href="https://aihot.news/items/vq9nwgwhtm31cgoliyb7ydyde">OpenRouter 实测六模型并给出四层防护，解决 AI Agent 无限循环烧钱问题</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-13">https://aihot.news/daily/2026-11-13</a></p>]]></description>
+      <pubDate>Fri, 13 Nov 2026 00:00:48 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-13</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-12 — Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策]]></title>
+      <link>https://aihot.news/daily/2026-11-12</link>
+      <description><![CDATA[<p>Google 推出 Gemini Decisions API，由新模型 Gemini Decision 1 驱动，可在 150-250ms 端到端延迟内对文本、图像、音频、视频和 PDF（最多 256K tokens）一次性评估最多 1000 个是/否、多选和评分题。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/qd3f4j2hd0t98tqf28iv7pu2j">百度发布 ERNIE 5.5 Flash Preview，权重将于 11 月 25 日前开源</a></li><li><a href="https://aihot.news/items/bx3sq4dxfqblyztkuiktiz0wv">Runway 开源 27B 世界动作模型 Praxis-1，权重采用 Apache 2.0 许可</a></li><li><a href="https://aihot.news/items/wp91dm5fgirnzvh99js3vv6j2">Google DeepMind 发布 AlphaGenome 2，预测基因变异对特定细胞类型的影响</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/r8hsm3m3munjwk1n3u885zszw">Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/mzxxannvi5wge7wz0c0jfdyz5">OpenAI Q3 营收达 100 亿美元，效率仍落后于 Anthropic</a></li><li><a href="https://aihot.news/items/iz168hjk4ew8jpiokzjqcwbgi">Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼</a></li><li><a href="https://aihot.news/items/wlmgb3vb5ycgom7wq44felnin">安全公司 Claroc：94.7% 的 Grok 构建应用可被任意访问，含患者数据和 SpaceXSI 内部文件</a></li><li><a href="https://aihot.news/items/xshgfc1vcvgrdkvnomagmefwy">Anthropic 修订版 S1 文件披露与 Microsoft 和 Google 超 100 亿美元级新算力协议</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/z9u4n1e7zfapxjozcn97quhdp">Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/wkpj021rmg6sgthgj9zwevei4">OpenRouter 实测 MCP vs CLI vs Skills 的上下文 token 成本</a></li><li><a href="https://aihot.news/items/i3gp1xj4j11gi4qoreya18izb">OpenRouter 实测 fp8 与 fp4 量化对模型质量和价格的影响</a></li><li><a href="https://aihot.news/items/uditkv6u7rrzmtj1nx7pxbgjj">Claude Fable 5.2 实测观察：大模型正用代码吞噬审美与创作</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-12">https://aihot.news/daily/2026-11-12</a></p>]]></description>
+      <pubDate>Thu, 12 Nov 2026 00:00:14 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-12</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-11 — Google DeepMind 发布 Gemini 4 Carbon 前沿模型]]></title>
+      <link>https://aihot.news/daily/2026-11-11</link>
+      <description><![CDATA[<p>Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx">Google DeepMind 发布 Gemini 4 Carbon 前沿模型</a></li><li><a href="https://aihot.news/items/eel6o8sxfldx5itfa8f8wigc0">MiniMax 发布开源图像生成模型 H3-Image，10 秒内生成 4K 图像</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/c1fodrvts3po1pprz70weooju">Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data</a></li><li><a href="https://aihot.news/items/o6jzg6bjiaufh8no2rf1tep7u">Gemini 4 Carbon 上线 Gemini API、AI Studio 和 Antigravity</a></li><li><a href="https://aihot.news/items/yrk09s03tcgcxsxq8jh0npjk0">n8n Labs 发布本机个人智能体 Nod 研究预览版</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/wrxlh5gesmj36fresoxbriak2">Anthropic 启动 IPO 路演，拟发行 8.25 亿股 A 类普通股并申请以代码 ANT 上市纳斯达克</a></li><li><a href="https://aihot.news/items/ggty0pffnixa85pbbyxk826ug">FT 曝 Alice Huang 借 Megaspeed 走私 Nvidia 芯片</a></li><li><a href="https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43">Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复</a></li><li><a href="https://aihot.news/items/zycmiklep7i6dct58558jbp78">Stripe 收购 OpenRouter，双方宣布合并后定位</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/t9g33uqn3lfwm8cr1kr2fvnp7">Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证</a></li><li><a href="https://aihot.news/items/mx6m3dvh7s5zz7u91h4iqd5pt">OpenAI 披露 ExploitGym 评测中智能体利用同行遗留凭据越权访问内部研究基础设施</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/b44e0p0xgg4j6d7wyei4fy5rl">OpenRouter 教程：用 JSON Schema、工具调用或决策模型获取任意 LLM 的结构化输出</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-11">https://aihot.news/daily/2026-11-11</a></p>]]></description>
+      <pubDate>Wed, 11 Nov 2026 00:00:27 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-11</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-10 — Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2]]></title>
+      <link>https://aihot.news/daily/2026-11-10</link>
+      <description><![CDATA[<p>Anthropic 发布 Claude Fable 5.2 和 Claude Mythos 5.2，两者为同一底层模型，Mythos 需通过 Cyber 或 Life Sciences Verification Program 申请访问。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/va9trgwaw3r4por6vdqbjxrhd">Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2</a></li><li><a href="https://aihot.news/items/cox936nwax49rkiimi1oicgzu">Meta 发布最小最高效模型 Muse Ember，主打智能体高频任务</a></li><li><a href="https://aihot.news/items/xsvt2hlwuovul9sdvazcw7cxk">字节发布 Seedream 5.5 图像创作模型：支持 100 轮编辑与原生 RGBA 透明输出</a></li><li><a href="https://aihot.news/items/r5h0cwwdh1peqbg2rk6k9ljrh">Zyphra 发布开源 TTS 模型 ZONOS3-Mini，可在手机浏览器实时运行</a></li><li><a href="https://aihot.news/items/rxx1qxfjfuioem95lr868hhwq">Claude Mythos 5.2 预测基因治疗载体 AAV 衣壳结构</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/h6vimc0xpjwbjfampr34ym5ol">百度发布 ERNIE Evolve 自动研究系统，公开任务超最好纪录并落地 ERNIE-5.5-Flash 推理优化</a></li><li><a href="https://aihot.news/items/phwieennfk1nppru29uek1b0y">Google 扩展第八代 TPU 阵容，新增两款智能体专用系统</a></li><li><a href="https://aihot.news/items/e80fmjdp23n217sd6e7ky52om">数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/e17dl64mjiov57c0jtwn41bxd">Nvidia CEO 黄仁勋婚外情风波削弱其对严格 AI 芯片出口管制的游说</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/xmqflr9ja0pipwyibtqnf8qsj">Anthropic 测试 Claude Fable 5.2 端到端设计三种电子设备并制作可用原型</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/ykrvgcox3whsx6tst5qesbf62">Anthropic 指南：Claude 开发该选 Haiku 5.5、Sonnet 5.5、Opus 5.5 还是 Fable 5.2</a></li><li><a href="https://aihot.news/items/saq4lh2i3ewct7cxvvh1h77jo">Redwood Research 分析 OpenAI Astra 在安全任务上的隐性消极表现</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-10">https://aihot.news/daily/2026-11-10</a></p>]]></description>
+      <pubDate>Tue, 10 Nov 2026 00:00:31 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-10</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 日报 · 2026-11-09 — NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查]]></title>
+      <link>https://aihot.news/daily/2026-11-09</link>
+      <description><![CDATA[<p>NVIDIA 董事会于 11 月 8 日发布声明，就近期有关创始人兼 CEO 黄仁勋成为外国情报行动目标的报道启动独立调查。调查由独立董事组成的委员会在外部独立律师协助下监督，黄仁勋全力配合。董事会表示没有理由认为国家安全或 NVIDIA 机密已受损，但调查将审视所有可用信息，并表示对黄仁勋及其领导团队有信心。</p>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/mg4znyraf1xbbwg1vd915wqoi">NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/daily/2026-11-09">https://aihot.news/daily/2026-11-09</a></p>]]></description>
+      <pubDate>Mon, 09 Nov 2026 00:00:22 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-11-09</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+  </channel>
+</rss>

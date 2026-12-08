@@ -1,0 +1,19 @@
+.markdown-doc {
+  overflow-wrap: anywhere;
+}
+
+.markdown-doc a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.markdown-doc table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.markdown-doc th,
+.markdown-doc td {
+  min-width: max-content;
+}

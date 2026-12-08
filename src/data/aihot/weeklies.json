@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "count": 31,
+  "items": [
+    {
+      "week": "2026-W49",
+      "periodStart": "2026-11-30",
+      "periodEnd": "2026-12-06",
+      "generatedAt": "2026-12-07T02:00:15.381Z",
+      "headline": "Anthropic and OpenAI joint statement: models found cryptographic weaknesses in the internet during testing",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W49"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W49"
+      }
+    },
+    {
+      "week": "2026-W48",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "generatedAt": "2026-11-30T02:00:30.235Z",
+      "headline": "NVIDIA announces Jensen Huang's return as president and CEO and to its board",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W48"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W48"
+      }
+    },
+    {
+      "week": "2026-W47",
+      "periodStart": "2026-11-16",
+      "periodEnd": "2026-11-22",
+      "generatedAt": "2026-11-23T02:00:44.957Z",
+      "headline": "Anthropic debuts on Nasdaq at $111, 33% above IPO price",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W47"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W47"
+      }
+    },
+    {
+      "week": "2026-W46",
+      "periodStart": "2026-11-09",
+      "periodEnd": "2026-11-15",
+      "generatedAt": "2026-11-16T02:00:46.471Z",
+      "headline": "NVIDIA announces CEO change: Jensen Huang steps down, CFO Colette Kress named interim CEO",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W46"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W46"
+      }
+    },
+    {
+      "week": "2026-W45",
+      "periodStart": "2026-11-02",
+      "periodEnd": "2026-11-08",
+      "generatedAt": "2026-11-09T02:00:17.870Z",
+      "headline": "OpenAI releases GPT-6 Cyber cybersecurity model",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W45"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W45"
+      }
+    },
+    {
+      "week": "2026-W44",
+      "periodStart": "2026-10-26",
+      "periodEnd": "2026-11-01",
+      "generatedAt": "2026-11-02T02:00:17.605Z",
+      "headline": "Anthropic files S-1 with the SEC to launch IPO, plans to list on Nasdaq under the ticker ANT",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W44"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W44"
+      }
+    },
+    {
+      "week": "2026-W43",
+      "periodStart": "2026-10-19",
+      "periodEnd": "2026-10-25",
+      "generatedAt": "2026-10-26T02:00:19.262Z",
+      "headline": "OpenAI details security hardening and red teaming for frontier model training environments",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W43"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W43"
+      }
+    },
+    {
+      "week": "2026-W42",
+      "periodStart": "2026-10-12",
+      "periodEnd": "2026-10-18",
+      "generatedAt": "2026-10-19T02:00:16.671Z",
+      "headline": "Google releases Gemini 4 Argon, a frontier model for complex engineering and scientific tasks",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W42"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W42"
+      }
+    },
+    {
+      "week": "2026-W41",
+      "periodStart": "2026-10-05",
+      "periodEnd": "2026-10-11",
+      "generatedAt": "2026-10-12T02:00:33.976Z",
+      "headline": "OpenAI rolls out GPT-6 and Intelligent UI to all ChatGPT users",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W41"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W41"
+      }
+    },
+    {
+      "week": "2026-W40",
+      "periodStart": "2026-09-28",
+      "periodEnd": "2026-10-04",
+      "generatedAt": "2026-10-05T02:00:27.342Z",
+      "headline": "Google DeepMind releases Gemini 4 Argon, first made available to trusted cyber defenders",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W40"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W40"
+      }
+    },
+    {
+      "week": "2026-W39",
+      "periodStart": "2026-09-21",
+      "periodEnd": "2026-09-27",
+      "generatedAt": "2026-10-01T11:48:29.840Z",
+      "headline": "Anthropic releases Claude Opus 5.5, 40% cheaper than Opus 5",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W39"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W39"
+      }
+    },
+    {
+      "week": "2026-W38",
+      "periodStart": "2026-09-14",
+      "periodEnd": "2026-09-20",
+      "generatedAt": "2026-09-21T02:00:08.427Z",
+      "headline": "Google DeepMind releases Gemini 3.8 Live and 3.8 Live Extended Thinking",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W38"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W38"
+      }
+    },
+    {
+      "week": "2026-W37",
+      "periodStart": "2026-09-07",
+      "periodEnd": "2026-09-13",
+      "generatedAt": "2026-09-14T02:01:10.961Z",
+      "headline": "OpenAI releases GPT-6 Astra for professional work scenarios",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W37"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W37"
+      }
+    },
+    {
+      "week": "2026-W36",
+      "periodStart": "2026-08-31",
+      "periodEnd": "2026-09-06",
+      "generatedAt": "2026-09-10T20:56:28.900Z",
+      "headline": "OpenAI releases GPT-6 Astra: a 1.05M-context computer-use model with access restricted after hitting Critical cybersecurity threshold",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W36"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W36"
+      }
+    },
+    {
+      "week": "2026-W35",
+      "periodStart": "2026-08-24",
+      "periodEnd": "2026-08-30",
+      "generatedAt": "2026-08-31T02:00:17.476Z",
+      "headline": "AI security and the compute race",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W35"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W35"
+      }
+    },
+    {
+      "week": "2026-W34",
+      "periodStart": "2026-08-17",
+      "periodEnd": "2026-08-23",
+      "generatedAt": "2026-08-24T02:00:14.349Z",
+      "headline": "AI infrastructure and security advance together",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W34"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W34"
+      }
+    },
+    {
+      "week": "2026-W33",
+      "periodStart": "2026-08-10",
+      "periodEnd": "2026-08-16",
+      "generatedAt": "2026-08-17T02:00:18.575Z",
+      "headline": "Agents go mainstream",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W33"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W33"
+      }
+    },
+    {
+      "week": "2026-W32",
+      "periodStart": "2026-08-03",
+      "periodEnd": "2026-08-09",
+      "generatedAt": "2026-08-10T02:00:17.219Z",
+      "headline": "Open-source models and agent infrastructure accelerate",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W32"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W32"
+      }
+    },
+    {
+      "week": "2026-W31",
+      "periodStart": "2026-07-27",
+      "periodEnd": "2026-08-02",
+      "generatedAt": "2026-08-03T02:00:16.203Z",
+      "headline": "The AI security versus open-source debate",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W31"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W31"
+      }
+    },
+    {
+      "week": "2026-W30",
+      "periodStart": "2026-07-20",
+      "periodEnd": "2026-07-26",
+      "generatedAt": "2026-07-27T02:00:18.130Z",
+      "headline": "Open-source models close in on the frontier as security incidents draw attention",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W30"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W30"
+      }
+    },
+    {
+      "week": "2026-W29",
+      "periodStart": "2026-07-13",
+      "periodEnd": "2026-07-19",
+      "generatedAt": "2026-07-20T02:00:19.712Z",
+      "headline": "Accelerating agent adoption amid security concerns",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W29"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W29"
+      }
+    },
+    {
+      "week": "2026-W28",
+      "periodStart": "2026-07-06",
+      "periodEnd": "2026-07-12",
+      "generatedAt": "2026-07-13T02:00:42.149Z",
+      "headline": "Model open-sourcing and deployment speed up as AI security and job polarization worsen",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W28"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W28"
+      }
+    },
+    {
+      "week": "2026-W27",
+      "periodStart": "2026-06-29",
+      "periodEnd": "2026-07-05",
+      "generatedAt": "2026-07-06T02:00:24.497Z",
+      "headline": "The model arms race and agents in production",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W27"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W27"
+      }
+    },
+    {
+      "week": "2026-W26",
+      "periodStart": "2026-06-22",
+      "periodEnd": "2026-06-28",
+      "generatedAt": "2026-07-02T18:59:26.311Z",
+      "headline": "The agent ecosystem takes shape",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W26"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W26"
+      }
+    },
+    {
+      "week": "2026-W25",
+      "periodStart": "2026-06-15",
+      "periodEnd": "2026-06-21",
+      "generatedAt": "2026-07-02T18:59:49.144Z",
+      "headline": "The golden age of AI applications and geopolitical rivalry",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W25"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W25"
+      }
+    },
+    {
+      "week": "2026-W24",
+      "periodStart": "2026-06-08",
+      "periodEnd": "2026-06-14",
+      "generatedAt": "2026-07-02T19:00:10.608Z",
+      "headline": "Super apps and the model arms race",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W24"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W24"
+      }
+    },
+    {
+      "week": "2026-W23",
+      "periodStart": "2026-06-01",
+      "periodEnd": "2026-06-07",
+      "generatedAt": "2026-07-02T19:00:26.278Z",
+      "headline": "The AI infrastructure race and the agent ecosystem boom",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W23"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W23"
+      }
+    },
+    {
+      "week": "2026-W22",
+      "periodStart": "2026-05-25",
+      "periodEnd": "2026-05-31",
+      "generatedAt": "2026-07-02T19:00:46.906Z",
+      "headline": "AI safety and ethics take center stage as the model race heats up",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W22"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W22"
+      }
+    },
+    {
+      "week": "2026-W21",
+      "periodStart": "2026-05-18",
+      "periodEnd": "2026-05-24",
+      "generatedAt": "2026-07-02T19:01:07.546Z",
+      "headline": "AI enters the era of autonomous agents and multimodality",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W21"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W21"
+      }
+    },
+    {
+      "week": "2026-W20",
+      "periodStart": "2026-05-11",
+      "periodEnd": "2026-05-17",
+      "generatedAt": "2026-07-02T19:01:26.334Z",
+      "headline": "Agents go mainstream as the model ecosystem fragments",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W20"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W20"
+      }
+    },
+    {
+      "week": "2026-W19",
+      "periodStart": "2026-05-04",
+      "periodEnd": "2026-05-10",
+      "generatedAt": "2026-07-02T19:01:42.942Z",
+      "headline": "The AI deployment race heats up with breakthroughs on both models and ecosystem",
+      "links": {
+        "aihot": "https://aihot.news/en/weekly/2026-W19"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/en/weekly/2026-W19"
+      }
+    }
+  ]
+}

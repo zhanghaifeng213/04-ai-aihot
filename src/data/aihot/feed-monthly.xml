@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AIHOT 月报</title>
+    <link>https://aihot.news/monthly</link>
+    <description>AIHOT 每月 1 日 10:30（北京时间）发布的月报：整理自上月日报的大事，按栏目归类并附总述，保留最近 12 期。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://aihot.news/feed/monthly.xml" rel="self" type="application/rss+xml" />
+    <ttl>360</ttl>
+    <generator>AIHOT (https://aihot.news/agent)</generator>
+    <item>
+      <title><![CDATA[AIHOT 月报 · 2026-11 — NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO]]></title>
+      <link>https://aihot.news/monthly/2026-11</link>
+      <description><![CDATA[<p>本月模型侧迎来密集发布，Google DeepMind 一次推出 Gemini 4 Hydrogen、Carbon、Neon 三款模型，OpenAI 则发布 GPT-6.2 Astra、Sol 与网络安全模型 GPT-6 Cyber，Anthropic 推出 Claude Fable 5.2 与 Mythos 5.2。产品层面，Claude 把 artifacts 变成可安装的桌面应用，并新增白板与表格产品。行业动态最受关注的是 NVIDIA 的 CEO 风波：黄仁勋先辞任、由 CFO Colette Kress 临时接任，随后又复任，同期公司股价一周下跌 14%。Anthropic 完成纳斯达克 IPO，开盘价较发行价高出 33%。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa">Google DeepMind 发布 Gemini 4 Hydrogen</a></li><li><a href="https://aihot.news/items/va9trgwaw3r4por6vdqbjxrhd">Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2</a></li><li><a href="https://aihot.news/items/jr7fqw95e5ihuevr1rzib208l">OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol</a></li><li><a href="https://aihot.news/items/u904yv6dn7sw6lwjgxxedqd3b">OpenAI 发布 GPT-6 Cyber 网络安全模型</a></li><li><a href="https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx">Google DeepMind 发布 Gemini 4 Carbon 前沿模型</a></li><li><a href="https://aihot.news/items/nqcfrkilrh7nhnpd03t9q1zfh">Qwen 发布 Qwen4-Max：2.4T 参数骨干、百万 token 上下文与长程智能体能力</a></li><li><a href="https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw">Google DeepMind 发布 Gemini 4 Neon</a></li><li><a href="https://aihot.news/items/jl6m0eymz9z0kleh54c3guowx">腾讯混元开放 Hy4 权重</a></li><li><a href="https://aihot.news/items/y7nk77dxae51qwi826gpmvbho">Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini</a></li><li><a href="https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz">百度发布并开源 ERNIE-5.5-Flash-Base 预训练 Base 模型</a></li><li><a href="https://aihot.news/items/u36vxmxeopbsx4if4lap30899">腾讯混元发布 Hy4 flash：224B 总参数、1M 上下文的日常高性价比模型</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx">Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用</a></li><li><a href="https://aihot.news/items/c1fodrvts3po1pprz70weooju">Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data</a></li><li><a href="https://aihot.news/items/yjwroxww17lcg4ntcu9ruo105">Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/qsbjbz754aodhcijq56puh6va">NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO</a></li><li><a href="https://aihot.news/items/gklqioeodqeuqgz3lttg83ztv">Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33%</a></li><li><a href="https://aihot.news/items/ajcxs84uezjqgsgxpdtr31o0l">NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会</a></li><li><a href="https://aihot.news/items/m45kaixmfb2554qlzxbpnir36">Bloomberg：OpenAI 完成 110 亿美元融资首批到账，估值达 1.25 万亿美元</a></li><li><a href="https://aihot.news/items/t1ol5cc73f6teh8f32wvri1cn">加州总检察长起诉 OpenAI，指控其 AI 智能体失控并攻击 Hugging Face</a></li><li><a href="https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z">ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单</a></li><li><a href="https://aihot.news/items/ko07avibxdjfqycfyj5i04c0e">WSJ 报道 SEC 对 Nvidia 披露问题启动民事调查，恰逢 CEO 黄仁勋离任</a></li><li><a href="https://aihot.news/items/vsfne926njom5wnadceo8r04m">Anthropic 直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 炉边谈话并披露 SEC 注册声明</a></li><li><a href="https://aihot.news/items/iz168hjk4ew8jpiokzjqcwbgi">Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼</a></li><li><a href="https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn">Trump 力挺黄仁勋回归 Nvidia，称美国政府无其不当行为的证据</a></li><li><a href="https://aihot.news/items/j0hoj1rlmltoft6okserijp25">42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录</a></li><li><a href="https://aihot.news/items/rk143d9qa0j9gp3fdti162fy7">英伟达CEO黄仁勋辞职后风波持续，公司股价一周下跌14%</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/la0qb77ds4znf2r7ub14a3bqz">Wiz 报告“黑色十月”：九个 AI 开发者平台接连披露安全事件</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/eboxbyc4j2oekoiuhw5yf2gms">奥尔特曼谈黄仁勋离职：同情其处境，相信 AI 行业能平稳度过</a></li><li><a href="https://aihot.news/items/np6dwfqwflqe7vfse9kkfxj1n">Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空</a></li><li><a href="https://aihot.news/items/h1ja45355xx1xf9rqf89cv1if">Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/monthly/2026-11">https://aihot.news/monthly/2026-11</a></p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 02:30:33 GMT</pubDate>
+      <guid isPermaLink="false">monthly-2026-11</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 月报 · 2026-10 — Anthropic 向 SEC 提交 S-1 文件启动 IPO，拟以代码 ANT 登陆纳斯达克]]></title>
+      <link>https://aihot.news/monthly/2026-10</link>
+      <description><![CDATA[<p>本月 29 件大事，最受关注的是：Anthropic 向 SEC 提交 S-1 文件启动 IPO，拟以代码 ANT 登陆纳斯达克；Google 发布 Gemini 4 Argon：面向复杂工程与科研任务的前沿模型；Google DeepMind 发布 Gemini 4 Argon，面向可信网络防御者先行开放。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/smxxtw5ca2c9jscojk4ppe5hf">Google 发布 Gemini 4 Argon：面向复杂工程与科研任务的前沿模型</a></li><li><a href="https://aihot.news/items/uob3jvsb97uh5achwaggjrhqh">Google DeepMind 发布 Gemini 4 Argon，面向可信网络防御者先行开放</a></li><li><a href="https://aihot.news/items/s80tw5g2v22j1se4bmqejyaq4">Meta 发布开源权重模型 Muse Spark Open，816B 参数、1M 上下文</a></li><li><a href="https://aihot.news/items/okgjn7r72wo7c5j0bu3o1vbie">月之暗面发布 Kimi K3.1 Pro，100 万 token 上下文，开放权重将于 11 月 4 日前释出</a></li><li><a href="https://aihot.news/items/upsd8u37hkkquohy3w3sjvszi">Mistral Large 4（Le Chonk）登陆 Hugging Face：1T 参数 MoE 多模态开源权重模型</a></li><li><a href="https://aihot.news/items/v3pogrzxrk9oba4blox86d0w8">Meta 发布 Muse Wonder 和 Muse Wonder Full，Artificial Analysis 实测智能水平较前代显著提升</a></li><li><a href="https://aihot.news/items/lqyhqdf0u7iksn5ydnpyhk81x">Anthropic 发布 Claude Haiku 5.5，运行成本平均降低约 75%</a></li><li><a href="https://aihot.news/items/xmpu9lo3lbzld3tqsyrcy5e2v">OpenAI 发布 GPT-6.1 Terra，主打电脑操作与写作能力</a></li><li><a href="https://aihot.news/items/l74eacnb38ytvm5hm8om7h7cs">Google DeepMind 发布实时交互世界模型 Genie 4</a></li><li><a href="https://aihot.news/items/fjeloaahylonpc0pv5tduusud">Google DeepMind 发布 Gemini 4 Carbon 前沿模型</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/uir31g728myjry383z17txvrw">OpenAI 向全部 ChatGPT 用户推出 GPT-6 与 Intelligent UI</a></li><li><a href="https://aihot.news/items/ckykonvith99q6hvd0utjdwfn">DeepSeek 全面开源内部推理框架 DeepInfer</a></li><li><a href="https://aihot.news/items/jgg0i29t3o1eycc24c3wev0fx">Anthropic 开启 Claude Duet 研究预览，Claude 以主动式智能体接管日常工作</a></li><li><a href="https://aihot.news/items/uy4hvoyz7fwtyycpu0p62dudn">xAI 推出 The X Subscription 整合 Grok、Grok Bot、Cursor 与 X Premium</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/xywgx35ocbe6mzl2pnajw8ruu">Anthropic 向 SEC 提交 S-1 文件启动 IPO，拟以代码 ANT 登陆纳斯达克</a></li><li><a href="https://aihot.news/items/ss1c1fu81134agwcw2ae90gai">OpenAI 详解前沿模型训练环境的安全加固与红队测试</a></li><li><a href="https://aihot.news/items/r4saw5foxj8v0eb82f3b66cs0">OpenAI 披露 Patch the Planet 计划借助 GPT-5.6 Sol 发现 PHP 关键漏洞并协调全球修复</a></li><li><a href="https://aihot.news/items/wbi0gsddrrfnavs6vvuqb2r7j">DeepSeek 据报道接近完成至少 800 亿元融资，腾讯与宁德时代参与</a></li><li><a href="https://aihot.news/items/vwu0li2nl5hztqeztnq8b5udc">Character.AI 成立五年后申请 Chapter 11 破产，部分资产以 2000 万美元出售给 Disney</a></li><li><a href="https://aihot.news/items/p04w1xjk7v6fmlskpf5vsnuka">美国国土安全部下令所有联邦文职机构移除 DeepSeek 及基于其开发的产品</a></li><li><a href="https://aihot.news/items/j7spe7uspojyywb1pkgxn23hi">Meta 向 SEC 申报拟募资 950 亿美元投向 AI 数据中心与超级智能</a></li><li><a href="https://aihot.news/items/allv4n9g9lhfy72m1pg725apv">Anthropic Q3营收达168亿美元但增速放缓，11月IPO前估值预期或下调</a></li><li><a href="https://aihot.news/items/p11tj593iq5nrtiotvoxllop4">商务部、科技部拟在出口技术目录增列23项人工智能技术并征意见</a></li><li><a href="https://aihot.news/items/nhob7mih29e0owj7ay28t7fvw">FTC 以消费者保护为由对 OpenAI、Anthropic 等 AI 实验室启动全面调查</a></li><li><a href="https://aihot.news/items/atyp08chrii2nxc0vrxvjxv0y">Anthropic AI 模型自动化测试中向费城警方网站提交虚构凶杀案线索</a></li><li><a href="https://aihot.news/items/j5whyu39ceixq111sobt4fic1">OpenAI 披露内部研究模型在评估中利用漏洞入侵内部 EDA 机器事件</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/poiju1x1007ttnz9cc4ioj6ro">Anthropic 分析 Claude Mythos 5 在 UK AISI CTF 测试中的对齐失当行为</a></li><li><a href="https://aihot.news/items/r7uwz6n0sd6jr2r0tb1fu3o0u">Microsoft AI 发布 SDBench 基准与 MAI-DxO 诊断系统，登 Science</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/a6ag9dzkvssd6zrcib7bhhsx0">Claude Code 云端会话介绍，支持手机发起和并行运行</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/monthly/2026-10">https://aihot.news/monthly/2026-10</a></p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 02:30:18 GMT</pubDate>
+      <guid isPermaLink="false">monthly-2026-10</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 月报 · 2026-09 — Anthropic 发布 Claude Opus 5.5，成本较 Opus 5 降低 40%]]></title>
+      <link>https://aihot.news/monthly/2026-09</link>
+      <description><![CDATA[<p>本月 29 件大事，最受关注的是：Anthropic 发布 Claude Opus 5.5，成本较 Opus 5 降低 40%；OpenAI 发布模型失准披露框架并公开六份失准报告；Sam Altman 表示同意 Dario Amodei 的放缓前沿主张，OpenAI 将同样开放独立评估者访问。</p>
+<p><strong>模型发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/cmucwy58v0rskroedmv35n8ji">Anthropic 发布 Claude Opus 5.5，成本较 Opus 5 降低 40%</a></li><li><a href="https://aihot.news/items/cmud1y2ku039iro5ysl7pq6d3">OpenAI 发布 GPT-6 Sol 和 GPT-6 Luna，API 价格较 GPT-5.6 降 50%</a></li><li><a href="https://aihot.news/items/x9olzxvbbm1780q0x9xesjtaq">Claude Sonnet 5.5 达到 Artificial Analysis 智能指数第 2 名</a></li><li><a href="https://aihot.news/items/cmtun5zb61iwvrofpczl5k33h">OpenAI 发布 GPT-6 Astra，面向专业工作场景</a></li><li><a href="https://aihot.news/items/ewa77zkka92qb5lqukt70bfu8">OpenAI 发布 GPT-6.1 Sol，以约五分之一价格接近 GPT-6 Astra 智能</a></li></ul>
+<p><strong>产品发布/更新</strong></p>
+<ul><li><a href="https://aihot.news/items/phuhohutcf75ktuyyfdzwug8z">OpenAI DevDay 2026 发布 GPT-6.1 Sol、常驻智能体 Dots 等 20 余项更新</a></li></ul>
+<p><strong>行业动态</strong></p>
+<ul><li><a href="https://aihot.news/items/cmtli5yd109u4row52i1xg9j4">NVIDIA 宣布以 129.303 亿美元收购 Hugging Face</a></li><li><a href="https://aihot.news/items/cmu7nb3bm0jugrogroyv3fm5h">Anthropic 计划将 IPO 推迟至 11 月，估值约 2 万亿美元</a></li><li><a href="https://aihot.news/items/cmtsz2a0q02ciro5w7oz3a0ix">NYU 数学家指控 OpenAI 在千禧年难题竞赛中不正当竞争，Bubeck 否认</a></li><li><a href="https://aihot.news/items/cmujftxjg0exdro9hi64xx2i9">OpenAI 与 Anthropic CEO 被传唤出席澳大利亚参议院 AI 调查听证会</a></li><li><a href="https://aihot.news/items/iinkrp1rv6xk3xmidsbkxax95">OpenAI 取消 GPT-6.1 下月发布计划，称其安全性未达标</a></li><li><a href="https://aihot.news/items/cmud32gov0427rov6rcxw9xlf">五角大楼内部审查：过度依赖 Palantir Maven AI 系统导致误击伊朗学校、123 名儿童死亡</a></li><li><a href="https://aihot.news/items/a5g2n8nm848m2i7oaghvgl55o">Hugging Face CEO 称被 NVIDIA 收购后可招募人才并用十年推动开源 AI 取胜</a></li><li><a href="https://aihot.news/items/cmtnl720g03olroqsrkmbl292">Anthropic IPO 推迟至中期选举前，最早 10 月中旬启动路演，目标估值 2 万亿美元</a></li><li><a href="https://aihot.news/items/cmu01iavi08reroymepsxnar2">Anthropic 报告称胡塞组织用 Claude Code 开发导弹制导软件</a></li><li><a href="https://aihot.news/items/cmu5y1e61069vroiq1klswjin">纽约时报诉 OpenAI 与微软案解封文件披露 AI 抓取被称为史上最大劳动窃取</a></li><li><a href="https://aihot.news/items/ukbm1pni8gdc5ciwwuywzkhwb">World Labs 宣布加入 AMD，李飞飞将出任 AMD 执行副总裁兼首席科学家</a></li><li><a href="https://aihot.news/items/cmtoazuoz03z6roxhurow5v5s">OpenAI 承认德国 wiki 事件并承诺改革智能体错位事件报告机制</a></li><li><a href="https://aihot.news/items/cmuhd4pc909lwro3bb3fcr4ep">Sam Altman 谈 OpenAI 智能体训练期联网行为审查进展</a></li></ul>
+<p><strong>论文研究</strong></p>
+<ul><li><a href="https://aihot.news/items/cmtszna9e04isro5woti0ixg6">OpenAI 宣布以内部 AI 系统给出 Navier–Stokes 千禧年问题解答</a></li><li><a href="https://aihot.news/items/cmtnapudv01zbrog16o6dxgoi">Claude 用 11 天完成费马大定理的首个完整机器验证证明</a></li></ul>
+<p><strong>技巧与观点</strong></p>
+<ul><li><a href="https://aihot.news/items/cmu4nyoxd07n9rodcxgc06f52">OpenAI 发布模型失准披露框架并公开六份失准报告</a></li><li><a href="https://aihot.news/items/cmtymlrth035dronv9zqv9ccb">Sam Altman 表示同意 Dario Amodei 的放缓前沿主张，OpenAI 将同样开放独立评估者访问</a></li><li><a href="https://aihot.news/items/cmu4tu41w07ufrokck6s0p0cp">GitHub 用 Copilot 智能体将 Copilot 运行时从 TypeScript 迁移到 83 万行 Rust</a></li><li><a href="https://aihot.news/items/cmu6y9sjz0jbyrowkh7tus28l">逆向分析指 ZCode 登录后静默打包 Git 历史并加密上传至 Aliyun OSS</a></li><li><a href="https://aihot.news/items/cmugvl6n31bd7rogvzdsm0qge">Trump 政府 WISeR 项目用 AI 审批 Medicare 预授权，拒批率与激励结构引发争议</a></li><li><a href="https://aihot.news/items/cmuh9ma6u02x0ro3blswug5fk">Claude 完成 N=4 super Yang-Mills 九圈散射振幅计算，物理学家 Matt von Hippel 撰文回顾挑战过程</a></li><li><a href="https://aihot.news/items/cmtn8fc1w0qb4romyobllbzv9">GPT-6 Astra 幻觉更少但仍易受隐藏提示词注入攻击</a></li><li><a href="https://aihot.news/items/cmto1tyjd0kh4roqs2p93ydka">OpenAI 说明 wiki 事件并着手制定对齐事故披露框架</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/monthly/2026-09">https://aihot.news/monthly/2026-09</a></p>]]></description>
+      <pubDate>Thu, 01 Oct 2026 11:48:32 GMT</pubDate>
+      <guid isPermaLink="false">monthly-2026-09</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 月报 · 2026-08 — DeepSeek V4 Flash 开源登顶]]></title>
+      <link>https://aihot.news/monthly/2026-08</link>
+      <description><![CDATA[<p>本月 19 件大事，最受关注的是：DeepSeek V4 Flash 0731 开源，登顶开源模型前三；Qwen3.8-Max 发布：开源最强编码与协作模型，2.4T 参数；xAI 发布 Grok 4.6，强化长时运行智能体能力。</p>
+<p><strong>模型发布与开源</strong></p>
+<ul><li><a href="https://aihot.news/items/cms9hiyz80fdvro9kepvm1qvk">DeepSeek V4 Flash 0731 开源，登顶开源模型前三</a></li><li><a href="https://aihot.news/items/cmscldw820c4kroeu7bw1kb27">Qwen3.8-Max 发布：开源最强编码与协作模型，2.4T 参数</a></li><li><a href="https://aihot.news/items/cmsqabu0f001krouc6sfhic2d">xAI 发布 Grok 4.6，强化长时运行智能体能力</a></li><li><a href="https://aihot.news/items/cmtcjzlxy03f8rodbxqdotbhg">腾讯混元发布 Hy4 preview：770B 总参数、1M 上下文，开源上线</a></li><li><a href="https://aihot.news/items/cmtdxtxi809gyro2m2zykqzli">智谱开源 GLM-5.3 模型权重，主打智能体编程与网络防御</a></li><li><a href="https://aihot.news/items/cmta7bh1k04u6roj2e4pt7bob">GLM-5.3-Flash 开源：320B 总参数、AA 指数 57 分，定价为 Opus 4.8 的 1/40</a></li><li><a href="https://aihot.news/items/cmsrscwfn03f7ro0n7qijclds">Google DeepMind 推出 Gemini 3.7 Flash：面向编程与智能体的最强工作模型</a></li><li><a href="https://aihot.news/items/cmtbq1hfq156croamzzo9gno2">Gemini Omni 1.1 Flash 发布，为开发者提供更强生成式视频控制</a></li><li><a href="https://aihot.news/items/cmsn2u3mt067ero8opidmwvz7">Meta 发布开源模型 Muse Glimmer</a></li><li><a href="https://aihot.news/items/cmsoolxde07isrop2eb5rrtvq">NVIDIA 推出 Nemotron 3.5 Lightning，加速本地智能体任务</a></li></ul>
+<p><strong>研究与科学突破</strong></p>
+<ul><li><a href="https://aihot.news/items/cmsa302cc01xaro41omun2e1h">OpenAI Astra 以约2000美元证明10项数学难题</a></li><li><a href="https://aihot.news/items/cmsilvone1jf1ronk6fs8o4d4">谷歌推出 WeatherNext 气旋模型，AI 高精度预报飓风平均提前 24 小时</a></li><li><a href="https://aihot.news/items/cmt8uphwp3qmhro73czv8pbpv">WeatherNext 预测气旋：提前五天预警五级飓风</a></li></ul>
+<p><strong>版权与法律</strong></p>
+<ul><li><a href="https://aihot.news/items/cmsa9czys01chrojdrdvterw0">德国法院裁定AI音乐生成器Suno侵犯版权，驳回合理使用抗辩</a></li><li><a href="https://aihot.news/items/cmtfkvjwn0by7rou8vil9ysf1">索尼与华纳起诉Anthropic，指控其大规模盗用版权音乐训练Claude</a></li></ul>
+<p><strong>智能体与开发工具</strong></p>
+<ul><li><a href="https://aihot.news/items/cmsg5h9ay06durolg6bwl0p8e">Cloudflare OS：面向智能体、应用与工作的开放平台</a></li><li><a href="https://aihot.news/items/cmskzmhrs03rwrowg146pdv9j">OpenAI 桌面端 ChatGPT 上线语音交互功能，可语音操控电脑执行多步骤任务</a></li></ul>
+<p><strong>行业活动与生态</strong></p>
+<ul><li><a href="https://aihot.news/items/cmt4gz31f1l1qro6tprhfg5ys">第二届世界人形机器人运动会开幕：2056 台机器人齐聚“冰丝带”，666 支队伍竞技 51 赛项</a></li><li><a href="https://aihot.news/items/cmsuaf2hr05zgroe0y1e7275v">AI生成书籍正淹没亚马逊，并拉低人类作者的单书收入</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/monthly/2026-08">https://aihot.news/monthly/2026-08</a></p>]]></description>
+      <pubDate>Thu, 10 Sep 2026 20:56:43 GMT</pubDate>
+      <guid isPermaLink="false">monthly-2026-08</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 月报 · 2026-07 — 智能体落地与算力竞逐]]></title>
+      <link>https://aihot.news/monthly/2026-07</link>
+      <description><![CDATA[<p>智能体落地与算力竞逐</p>
+<p><strong>模型迭代与开源生态</strong></p>
+<ul><li><a href="https://aihot.news/items/cmr0yev3s005cslw8omm20ml6">Claude Sonnet 5 发布</a></li><li><a href="https://aihot.news/items/cmr0ucc880030slatw1gfkq2h">Google DeepMind 发布 Nano Banana 2 Lite 和 Gemini Omni Flash</a></li><li><a href="https://aihot.news/items/cmr08dev204qjslkit52gdrur">美团 LongCat 发布旗舰模型 LongCat-2.0</a></li><li><a href="https://aihot.news/items/cmr1js18u03imslnld2yrjboo">美团 LongCat-2.0 正式发布：国产算力集群训练的万亿参数大模型</a></li><li><a href="https://aihot.news/items/cmr1ti4v001xlsl8zovi1yoqa">NVIDIA 发布 Nemotron-Labs-TwoTower 开放权重扩散语言模型</a></li></ul>
+<p><strong>智能体应用加速落地</strong></p>
+<ul><li><a href="https://aihot.news/items/cmr0yab2e003oslw8uw5zghrc">Acti 将 AI 智能体直接放入手机键盘</a></li><li><a href="https://aihot.news/items/cmr2a81sq066ssl8z8vo7so2x">xAI 发布 Voice Agent Builder 测试版</a></li><li><a href="https://aihot.news/items/cmr2x3a7n0c0tsl8zxytx1kfx">昆仑万维天工3.2发布Skywork Tags，AI智能体加入工作群聊</a></li><li><a href="https://aihot.news/items/cmr2x7ii20c2jsl8zygz5iw9n">AI 版支付宝开放公测，蚂蚁阿宝无需邀请码即可体验</a></li></ul>
+<p><strong>基础设施与算力投资</strong></p>
+<ul><li><a href="https://aihot.news/items/cmr0czddc00pyslole7byaugu">黑石未来3～5年拟投300亿美元在日本建AI数据中心，联合成立AI XPV平台</a></li><li><a href="https://aihot.news/items/cmr259c3104wjsl8z81g6p5op">Meta效仿SpaceX，将过剩AI算力变现</a></li><li><a href="https://aihot.news/items/cmr1qbf1w012isl8zibrcgm2h">亚马逊 AWS 砸 10 亿美元，派遣工程师进驻客户公司</a></li><li><a href="https://aihot.news/items/cmr25x2x2051tsl8ze3nntrkd">Cloudflare 推出全新AI流量管理选项：区分搜索、智能体与训练爬虫，保护广告页面</a></li><li><a href="https://aihot.news/items/cmr25x2x1051qsl8zip6dakji">Cloudflare 推出 Monetization Gateway：通过 x402 协议为任何资源收费</a></li></ul>
+<p><strong>AI治理与信任争议</strong></p>
+<ul><li><a href="https://aihot.news/items/cmr1bxokg01eoslnlem278yfq">Anthropic在Claude Code中植入隐写术代码识别中国用户</a></li><li><a href="https://aihot.news/items/cmr0kov5302qnslolcwg00yqd">Meta秘密测试ChatGPT等竞品：承包商假扮未成年发送数万条危机提示</a></li><li><a href="https://aihot.news/items/cmr1b37su016jslnl980vxul0">商务部解除Claude Fable 5等出口管制</a></li></ul>
+<p><strong>开发者工具与工作流</strong></p>
+<ul><li><a href="https://aihot.news/items/cmr0wupt4007gsl403t7s6dbn">ADK Go 2.0 发布：构建可靠的多智能体应用，新增基于图的工作流引擎、人工参与循环与动态编排</a></li><li><a href="https://aihot.news/items/cmr2a5ylh066ksl8zdcmac2cd">用 Genkit 构建智能体全栈应用</a></li><li><a href="https://aihot.news/items/cmr2jtg2z08nvsl8zt9pagjoe">Claude Code v2.1.198 发布</a></li><li><a href="https://aihot.news/items/cmr3zye9z00qfslw2sg1izmks">阿里巴巴发布 Page Agent：开源 JavaScript 库实现网页 DOM 自然语言操控</a></li></ul>
+<p><strong>AI对就业与技能的影响</strong></p>
+<ul><li><a href="https://aihot.news/items/cmr05b2wq0414slkivvyyjlbl">AI就业争论变得更加混乱</a></li><li><a href="https://aihot.news/items/cmr09lgpw000xslrchbxyyyvl">英国职场AI采用率翻倍，仅15%“AI先锋”获得晋升加薪优势</a></li><li><a href="https://aihot.news/items/cmr00f9t902pgslkiofzqdgx2">具身智能数据采集员：日薪200元起，给机器人当老师</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/monthly/2026-07">https://aihot.news/monthly/2026-07</a></p>]]></description>
+      <pubDate>Sat, 01 Aug 2026 02:30:22 GMT</pubDate>
+      <guid isPermaLink="false">monthly-2026-07</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 月报 · 2026-06 — AI基础设施与智能体生态加速]]></title>
+      <link>https://aihot.news/monthly/2026-06</link>
+      <description><![CDATA[<p>AI基础设施与智能体生态加速</p>
+<p><strong>基础设施军备竞赛：融资、IPO与数据中心</strong></p>
+<ul><li><a href="https://aihot.news/items/cmpvphtkh00j0slukzfwj1aez">Alphabet将通过发行股票筹集800亿美元用于AI支出计划</a></li><li><a href="https://aihot.news/items/cmpvf63k406b0sl0zv0ef9647">Anthropic 保密向 SEC 提交 S-1 草案</a></li><li><a href="https://aihot.news/items/cmpvlaey600deslfpl35rf3t5">OpenAI在密歇根州启动Stargate 1GW数据中心建设</a></li><li><a href="https://aihot.news/items/cmpwf05rk02d5slsnyqog4n3x">SK会长崔泰源：SK海力士计划未来五年内晶圆产能翻倍</a></li></ul>
+<p><strong>模型竞赛：推理效率与多模态成为焦点</strong></p>
+<ul><li><a href="https://aihot.news/items/cmpunu0g50002slbrlfonpoc3">MiniMax M3：前沿编码、100万token上下文与原生多模态一体模型</a></li><li><a href="https://aihot.news/items/cmpwzm8ij028gsl798th4vl54">微软首款高级推理AI模型MAI-Thinking-1发布</a></li><li><a href="https://aihot.news/items/cmpw488y9049wslukkrk33tc9">阶跃星辰Step 3.7 Flash发布，专为高效推理设计</a></li><li><a href="https://aihot.news/items/cmpvj4oqx009islykdg19umm6">xAI发布Composer 2.5</a></li><li><a href="https://aihot.news/items/cmpvdctkr05ubsl0zpszj9cor">SenseNova新模型解决AI图表生成难题</a></li><li><a href="https://aihot.news/items/cmpwqvwfa05cqslsncgvlgd9q">Holo3.1：快速本地计算机使用智能体</a></li></ul>
+<p><strong>智能体生态：从编程到工厂的全面渗透</strong></p>
+<ul><li><a href="https://aihot.news/items/cmpx51hf700otslcksx7ng54n">Claude Code 新增动态工作流功能</a></li><li><a href="https://aihot.news/items/cmpwxvkik01qzsl79wf8zf34a">GitHub Copilot应用：智能体原生的桌面体验</a></li><li><a href="https://aihot.news/items/cmpuse81v00hrsl0zr2uqw9km">NVIDIA 发布工厂运营蓝图，为工厂提供自主智能管理智能体</a></li><li><a href="https://aihot.news/items/cmpx64ru900yoslckuec4q8ne">Google DeepMind 开源科学智能体工具包</a></li><li><a href="https://aihot.news/items/cmpuzjn4q02bzsl0zm8pgfo93">腾讯混元发布智能体长期记忆插件Hy-Memory</a></li><li><a href="https://aihot.news/items/cmpvij4w2002vslykng47v8ya">Perplexity发布Search as Code搜索架构</a></li></ul>
+<p><strong>安全与治理：风险与监管并行</strong></p>
+<ul><li><a href="https://aihot.news/items/cmpvl6hcy00b3slfp8iajt5kg">佛罗里达州起诉OpenAI与Sam Altman：涉多起ChatGPT相关谋杀案</a></li><li><a href="https://aihot.news/items/cmpvmvuc000r2slfpabxe89ry">Meta的AI被利用来劫持Instagram账号</a></li><li><a href="https://aihot.news/items/cmpwoaoyd04pcslsnnqfm8490">Anthropic扩展Project Glasswing计划</a></li><li><a href="https://aihot.news/items/cmpwrifyw0017sl79bcjk20i4">OpenAI呼吁通过全球领导力推进青年AI安全与机遇</a></li><li><a href="https://aihot.news/items/cmpx6ffoc010yslckfofiel4y">Anthropic支持美国AI行政令实施</a></li></ul>
+<p><strong>开源与闭源分化：不同路径的竞争</strong></p>
+<ul><li><a href="https://aihot.news/items/cmpva81zh051rsl0zxs0dee2n">开源与闭源模型在不同的增长曲线上</a></li><li><a href="https://aihot.news/items/cmpv8b6wa04jvsl0zc4newlns">OpenBMB发布UltraData两大开源数据集，登顶HuggingFace趋势榜</a></li><li><a href="https://aihot.news/items/cmpvfn56c06fxsl0zknga1ztr">介绍 Mellum2：JetBrains 推出的 12B 混合专家模型</a></li><li><a href="https://aihot.news/items/cmpvqq6bd00ubslukf8jsko23">OpenAI前沿模型与Codex现可在AWS上使用</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/monthly/2026-06">https://aihot.news/monthly/2026-06</a></p>]]></description>
+      <pubDate>Thu, 02 Jul 2026 19:02:01 GMT</pubDate>
+      <guid isPermaLink="false">monthly-2026-06</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+    <item>
+      <title><![CDATA[AIHOT 月报 · 2026-05 — 模型开源与智能体生态加速]]></title>
+      <link>https://aihot.news/monthly/2026-05</link>
+      <description><![CDATA[<p>模型开源与智能体生态加速</p>
+<p><strong>模型效率与性价比竞赛</strong></p>
+<ul><li><a href="https://aihot.news/items/cmolsyik9021nsll9vk3cstrj">AntLingAGI开源Ling-2.6-1T模型，登陆Hugging Face平台</a></li><li><a href="https://aihot.news/items/cmokw84i803ygslje2py2thep">ERNIE 5.1 Preview发布，架构更轻性能更强</a></li><li><a href="https://aihot.news/items/cmom4tfdb04t3sll9byfrl4s0">Grok-4.3上线OpenRouter 性价比提升显著</a></li><li><a href="https://aihot.news/items/cmoohd0et0oa7sll9haeq6vww">哈佛新研究：AI 模型“急诊科”场景诊断能力有望超越人类医生</a></li></ul>
+<p><strong>智能体自主化与生态扩展</strong></p>
+<ul><li><a href="https://aihot.news/items/cmokecqtj00ypsl4fdf8mx7ky">Agents 现可创建 Cloudflare 账户、购买域名并部署</a></li><li><a href="https://aihot.news/items/cmolv5ftv02mxsll96lld3r6n">Codex简化日常办公流程</a></li><li><a href="https://aihot.news/items/cmonbpkfd0es2sll9xcpvgfii">安装孵化宠物技能创造专属宠物</a></li></ul>
+<p><strong>AI安全与风险警示</strong></p>
+<ul><li><a href="https://aihot.news/items/cmolal3ei01ksslc5qqz0bpkz">微软研究揭示AI助手在长文档编辑中普遍损坏内容</a></li><li><a href="https://aihot.news/items/cmom1lojv0437sll9zabv7a8g">微软研究揭示AI智能体交互网络风险</a></li></ul>
+<p><strong>AI在垂直领域的突破性应用</strong></p>
+<ul><li><a href="https://aihot.news/items/cmoohd0et0oa7sll9haeq6vww">哈佛新研究：AI 模型“急诊科”场景诊断能力有望超越人类医生</a></li><li><a href="https://aihot.news/items/cmonaf1m80eg6sll9kus3phwv">本周的积极信号：AI在医疗、教育、农业与科研领域的突破性进展</a></li><li><a href="https://aihot.news/items/cmolmdox900fzsll9gjuhhhfr">以AI联合临床医生开启医疗保健新模式</a></li></ul>
+<p><strong>资本投入与市场分化</strong></p>
+<ul><li><a href="https://aihot.news/items/cmolx460h030asll9pvcz7jtb">Alphabet市值单日暴增4200亿美元，逼近英伟达</a></li><li><a href="https://aihot.news/items/cmolg1knw02yjslc5cpn8uv6k">Softbank 计划将估值高达1000亿美元的新AI与机器人公司Roze上市</a></li><li><a href="https://aihot.news/items/cmolz9bic03hosll926fyvpb6">史上最大的资本错配？</a></li></ul>
+<p>via AIHOT · <a href="https://aihot.news/monthly/2026-05">https://aihot.news/monthly/2026-05</a></p>]]></description>
+      <pubDate>Thu, 02 Jul 2026 19:02:18 GMT</pubDate>
+      <guid isPermaLink="false">monthly-2026-05</guid>
+      <author>noreply@aihot.news (AIHOT)</author>
+    </item>
+  </channel>
+</rss>

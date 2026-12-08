@@ -1,0 +1,58 @@
+{
+  "total": 5964,
+  "statusOk": 5964,
+  "real": 1070,
+  "placeholder": 4894,
+  "mismatches": 0,
+  "emptyTitles": 0,
+  "byGroup": {
+    "page": {
+      "total": 16,
+      "real": 16,
+      "placeholder": 0,
+      "mismatch": 0
+    },
+    "daily": {
+      "total": 230,
+      "real": 30,
+      "placeholder": 200,
+      "mismatch": 0
+    },
+    "item": {
+      "total": 2995,
+      "real": 709,
+      "placeholder": 2286,
+      "mismatch": 0
+    },
+    "leaderboard": {
+      "total": 321,
+      "real": 100,
+      "placeholder": 221,
+      "mismatch": 0
+    },
+    "monthly": {
+      "total": 7,
+      "real": 7,
+      "placeholder": 0,
+      "mismatch": 0
+    },
+    "story": {
+      "total": 2326,
+      "real": 158,
+      "placeholder": 2168,
+      "mismatch": 0
+    },
+    "topic": {
+      "total": 38,
+      "real": 38,
+      "placeholder": 0,
+      "mismatch": 0
+    },
+    "weekly": {
+      "total": 31,
+      "real": 12,
+      "placeholder": 19,
+      "mismatch": 0
+    }
+  }
+}
